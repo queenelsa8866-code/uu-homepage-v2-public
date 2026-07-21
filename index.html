@@ -35,19 +35,69 @@
     .hero-reference-theme>img:first-child{z-index:0}.hero-reference-theme .hero-runner-v2{inset:auto 5.3% -316px auto;width:auto;height:1165px;z-index:1;object-fit:contain;object-position:center bottom;filter:none;transform:none!important;will-change:auto;pointer-events:none}.hero-reference-theme.ai-active .hero-runner-v2{height:1165px;inset:auto 5.3% -316px auto;transform:none!important}
     @media(max-width:1400px){.hero-reference-theme .shell{width:calc(100% - 120px)}.hero-reference-theme .hero-copy{width:600px}.hero-reference-theme h1{font-size:58px}.hero-reference-theme .hero-runner-v2,.hero-reference-theme.ai-active .hero-runner-v2{right:1%;height:880px;bottom:-36px}}
     @media(max-width:560px){.hero-reference-theme h1{font-size:34px;line-height:1.22;letter-spacing:-.035em}.hero-reference-theme .ai-order-input{font-size:14px}.hero-reference-theme .ai-order-submit{min-width:104px;padding:0 14px;font-size:16px}.ai-order-capabilities{justify-content:center;gap:5px;padding:8px}.ai-order-capabilities strong{display:none}.ai-order-capabilities span{padding:4px 7px;font-size:11px}}
+    /* V2 AI order flow: the workspace overlays the existing card so the hero never reflows. */
+    .hero-reference-theme.ai-active .hero-copy{transform:none!important}.hero-reference-theme.ai-active .ai-order-foot{opacity:0;pointer-events:none}.hero-reference-theme .ai-order{transform:translateY(-14px)}.ai-order{height:107px!important;overflow:visible!important;position:relative}.ai-order.is-open>.ai-order-form{visibility:hidden;pointer-events:none}.ai-order.is-open>.ai-order-head,.ai-order.is-open>.ai-order-messages{display:none}.ai-workspace{display:none;position:absolute;z-index:30;left:-1px;top:-1px;width:calc(100% + 2px);height:326px;border:1px solid #c9cdca;border-radius:8px;background:#fff;box-shadow:0 16px 38px rgba(17,20,18,.12);overflow:hidden;color:#202421}.ai-order.is-open .ai-workspace{display:flex;flex-direction:column}.ai-workspace-head{height:46px;flex:0 0 auto;padding:0 15px;display:flex;align-items:center;border-bottom:1px solid #ece4df;background:#fffaf7}.ai-workspace-brand{font-size:13px;font-weight:850}.ai-workspace-steps{margin-left:auto;display:flex;align-items:center;gap:6px;color:#939792;font-size:11px}.ai-workspace-steps span{width:19px;height:19px;border:1px solid #d9dcd8;border-radius:50%;display:grid;place-items:center;background:#fff}.ai-workspace-steps span.is-current,.ai-workspace-steps span.is-done{border-color:#ff5a00;background:#ff5a00;color:#fff}.ai-workspace-close{width:30px;height:30px;margin-left:10px;border:0;background:transparent;color:#747874;font-size:21px;line-height:1;cursor:pointer}.ai-view{display:none;min-height:0;flex:1}.ai-view.is-active{display:flex;flex-direction:column}.ai-view-body{min-height:0;flex:1;padding:14px 16px;overflow:auto}.ai-user-brief{display:flex;align-items:center;gap:8px;margin-bottom:12px;color:#666b67;font-size:12px;white-space:nowrap;overflow:hidden}.ai-user-brief:before{content:"AI";flex:0 0 auto;padding:3px 5px;border-radius:3px;background:#fff0e7;color:#ff5a00;font-size:10px;font-weight:850}.ai-user-brief span{overflow:hidden;text-overflow:ellipsis}.ai-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ai-field{min-width:0;padding:8px 10px;border:1px solid #e3e5e2;border-radius:5px;background:#fafbf9}.ai-field.ai-field-wide{grid-column:auto}.ai-field span{display:block;margin-bottom:3px;color:#898e89;font-size:10px}.ai-field input{width:100%;height:20px;padding:0;border:0;outline:0;background:transparent;color:#242824;font:650 12px/1.3 inherit;text-overflow:ellipsis}.ai-view-actions{height:58px;flex:0 0 auto;padding:8px 12px;display:flex;align-items:center;justify-content:flex-end;gap:9px;border-top:1px solid #eceeeb;background:#fff}.ai-primary,.ai-secondary{height:40px;padding:0 18px;border-radius:4px;font:750 13px/1 inherit;cursor:pointer}.ai-primary{border:1px solid #ff5a00;background:#ff5a00;color:#fff}.ai-primary:hover{background:#eb5200}.ai-primary[disabled]{opacity:.62;cursor:wait}.ai-secondary{border:1px solid #d7dad6;background:#fff;color:#414641}.ai-quote-summary{display:grid;grid-template-columns:1.25fr .75fr;gap:14px;height:100%}.ai-route-summary{padding:13px;border:1px solid #e4e6e3;border-radius:5px;background:#fafbf9}.ai-route-summary strong{display:block;margin-bottom:11px;font-size:13px}.ai-route-row{display:grid;grid-template-columns:28px 1fr;gap:8px;margin-top:8px;font-size:12px;line-height:1.45}.ai-route-row b{color:#ff5a00}.ai-price-card{padding:13px 14px;border-radius:5px;background:#fff4ed}.ai-price-card span{color:#777d78;font-size:11px}.ai-price-card strong{display:block;margin:5px 0 9px;color:#ff5a00;font-size:28px;letter-spacing:-.03em}.ai-price-detail{display:grid;gap:5px;color:#666c67;font-size:11px}.ai-handoff-layout{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;height:100%;padding:2px 12px}.ai-handoff-qr{width:142px;height:142px;padding:7px;border:1px solid #e2e5e1;background:#fff}.ai-handoff-qr img{width:100%;height:100%;object-fit:contain}.ai-handoff-copy h3{margin:0 0 8px;font-size:18px}.ai-handoff-copy p{margin:0;color:#666b67;font-size:12px;line-height:1.65}.ai-handoff-note{margin-top:12px;padding:8px 10px;background:#f2f8f4;color:#25844b;font-size:11px;line-height:1.45}.ai-success{height:100%;display:grid;place-items:center;text-align:center;padding:14px}.ai-success-mark{width:46px;height:46px;margin:0 auto 9px;border-radius:50%;display:grid;place-items:center;background:#eaf8ef;color:#24a45a;font-size:24px;font-weight:900}.ai-success h3{margin:0;font-size:19px}.ai-success p{margin:7px 0 0;color:#666b67;font-size:12px;line-height:1.55}.ai-success-code{display:inline-block;margin-top:8px;padding:5px 9px;background:#f4f5f3;color:#424642;font-size:11px}.ai-order button:focus-visible,.ai-order input:focus-visible{outline:3px solid rgba(255,90,0,.22);outline-offset:2px}
+    .hero-reference-theme .ai-order.is-open{transform:translateY(-78px)}.ai-workspace{height:286px}.ai-view-body{padding:9px 12px}.ai-user-brief{margin-bottom:7px}.ai-fields{gap:6px}.ai-field{padding:5px 8px}.ai-field span{margin-bottom:1px}.ai-field input{height:18px}.ai-view-actions{height:50px;padding:5px 10px}.ai-primary,.ai-secondary{height:38px}.ai-handoff-qr{width:126px;height:126px}.ai-handoff-layout{grid-template-columns:134px 1fr}
+    @media(max-width:900px){.hero-reference-theme.ai-active .hero-copy{transform:none!important}.hero-reference-theme .ai-order{transform:translateY(-8px)}.hero-reference-theme .ai-order.is-open{transform:translateY(-70px)}.ai-workspace{height:300px}.ai-order{height:107px!important}.ai-handoff-layout{grid-template-columns:124px 1fr}.ai-handoff-qr{width:118px;height:118px}}
+    @media(max-width:560px){.ai-workspace{height:390px}.ai-workspace-head{padding:0 10px}.ai-workspace-steps{gap:4px}.ai-fields{grid-template-columns:1fr}.ai-field.ai-field-wide{grid-column:auto}.ai-quote-summary{grid-template-columns:1fr}.ai-handoff-layout{grid-template-columns:112px 1fr;gap:12px;padding:0}.ai-handoff-qr{width:108px;height:108px}.ai-view-actions{justify-content:stretch}.ai-primary,.ai-secondary{flex:1;padding:0 10px}}
+    /* Compact, in-place expansion: no copy overlap and no hero clipping. */
+    .hero-reference-theme .ai-order,.hero-reference-theme .ai-order.is-open{transform:translateY(-14px)}.ai-order-capabilities,.ai-order-form{transition:opacity .16s ease}.ai-order.is-open>.ai-order-capabilities,.ai-order.is-open>.ai-order-form{opacity:0;visibility:hidden}.ai-workspace{display:flex!important;flex-direction:column;height:210px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(9px) scale(.985);transform-origin:top left;transition:opacity .2s ease,transform .32s cubic-bezier(.22,1,.36,1),visibility 0s linear .32s}.ai-order.is-open .ai-workspace{opacity:1;visibility:visible;pointer-events:auto;transform:none;transition-delay:0s}.ai-workspace-head{height:36px;padding:0 12px}.ai-workspace-brand{font-size:12px}.ai-workspace-steps{gap:4px}.ai-workspace-steps span{width:17px;height:17px;font-size:10px}.ai-workspace-close{width:26px;height:26px;margin-left:7px}.ai-view.is-active{animation:aiViewIn .28s cubic-bezier(.22,1,.36,1)}.ai-view-body{padding:5px 10px}.ai-view[data-view="review"] .ai-user-brief{display:none}.ai-fields{gap:3px 6px}.ai-field{padding:3px 7px}.ai-field span{margin-bottom:0;font-size:9px;line-height:1.1}.ai-field input{height:17px;font-size:11px}.ai-view-actions{height:44px;padding:5px 9px}.ai-primary,.ai-secondary{height:34px;padding:0 15px;font-size:12px}.ai-user-brief{margin-bottom:5px;font-size:11px}.ai-quote-summary{gap:8px}.ai-route-summary,.ai-price-card{padding:7px 9px}.ai-route-summary strong{margin-bottom:4px;font-size:11px}.ai-route-row{grid-template-columns:22px 1fr;gap:5px;margin-top:3px;font-size:10px}.ai-price-card strong{margin:2px 0 4px;font-size:21px}.ai-price-detail{gap:2px;font-size:9px}.ai-handoff-layout{grid-template-columns:92px 1fr;gap:12px;padding:0 7px}.ai-handoff-qr{width:88px;height:88px;padding:4px}.ai-handoff-copy h3{margin-bottom:4px;font-size:15px}.ai-handoff-copy p{font-size:10px;line-height:1.5}.ai-handoff-note{margin-top:6px;padding:5px 7px;font-size:9px}.ai-success-mark{width:34px;height:34px;margin-bottom:5px;font-size:18px}.ai-success h3{font-size:15px}.ai-success p{margin-top:4px;font-size:10px}.ai-success-code{margin-top:5px;padding:3px 7px;font-size:9px}@keyframes aiViewIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+    @media(max-width:900px){.hero-reference-theme .ai-order,.hero-reference-theme .ai-order.is-open{transform:translateY(-8px)}.ai-workspace{height:230px}}
+    @media(max-width:560px){.ai-workspace{height:300px}.ai-workspace-head{height:38px}.ai-fields{grid-template-columns:1fr 1fr}.ai-view-actions{height:46px}.ai-primary,.ai-secondary{height:36px}.ai-handoff-layout{grid-template-columns:88px 1fr}.ai-handoff-qr{width:84px;height:84px}}
+    @media(prefers-reduced-motion:reduce){.ai-workspace,.ai-view.is-active{transition:none!important;animation:none!important}}
+    /* Cleaner idle card and a less boxy keyboard/focus state. */
+    .hero-reference-theme .ai-order{background:#fff;border-color:rgba(255,90,0,.24);box-shadow:none}.hero-reference-theme .ai-order-capabilities{background:#fff;border-bottom-color:#f0ebe7}.hero-reference-theme .ai-order-form,.hero-reference-theme .ai-order-input{background:#fff}.hero-reference-theme .ai-order-input{transition:background .18s ease,box-shadow .18s ease}.hero-reference-theme .ai-order-input:focus-visible{outline:none!important;outline-offset:0;box-shadow:inset 0 -2px 0 #ff5a00;background:#fffaf7}.hero-reference-theme .ai-order-submit:focus-visible,.hero-reference-theme .ai-workspace button:focus-visible{outline:2px solid #ff5a00;outline-offset:2px}
+    /* Refined AI console — precise, calm and unmistakably UU. */
+    .hero-reference-theme .ai-order{isolation:isolate;border:1px solid rgba(19,22,20,.14);border-radius:10px;background:rgba(255,255,255,.97);box-shadow:0 16px 42px rgba(20,24,21,.09),0 2px 8px rgba(20,24,21,.04);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.hero-reference-theme .ai-order:before{content:"";position:absolute;z-index:8;left:18px;top:-1px;width:88px;height:2px;background:linear-gradient(90deg,transparent,#ff5a00 35%,#ff8b4d 68%,transparent);opacity:0;animation:aiSignalSweep .9s .35s cubic-bezier(.22,1,.36,1) 1 both;pointer-events:none}.hero-reference-theme .ai-order-capabilities{min-height:42px;padding:0 16px;border-bottom:1px solid #eceeea;background:rgba(249,250,248,.92);border-radius:10px 10px 0 0}.ai-order-capabilities strong{display:flex;align-items:center;gap:9px;margin-right:auto;color:#1d211e;font-size:12px;font-weight:850;letter-spacing:.035em}.ai-order-capabilities strong:before{content:"";width:7px;height:7px;border-radius:50%;background:#ff5a00;box-shadow:0 0 0 4px rgba(255,90,0,.1);animation:aiPulse 2.4s ease-in-out infinite}.ai-order-capabilities span{padding:0 0 0 10px;border:0;border-left:1px solid #e2e4e1;border-radius:0;background:transparent;color:#6d726e;font-size:10px;font-weight:680;letter-spacing:.025em}.hero-reference-theme .ai-order-form{height:63px;padding:6px 6px 6px 17px;border-radius:0 0 10px 10px;background:#fff}.hero-reference-theme .ai-order-input{height:50px;padding:0 14px 0 0;color:#1e221f;font-size:16px;font-weight:650;letter-spacing:.005em}.hero-reference-theme .ai-order-input::placeholder{color:#525853;font-weight:610}.hero-reference-theme .ai-order-input:focus-visible{box-shadow:none;background:#fff}.hero-reference-theme .ai-order-form:focus-within{box-shadow:inset 0 -2px 0 rgba(255,90,0,.75)}.hero-reference-theme .ai-order-submit{height:46px;min-width:128px;margin:0;padding:0 18px;border:1px solid #ff5a00;border-radius:5px;background:#ff5a00;color:#fff;font-size:15px;font-weight:850;letter-spacing:.04em;transition:background .22s ease,border-color .22s ease,transform .22s cubic-bezier(.22,1,.36,1)}.hero-reference-theme .ai-order-submit:after{content:"↗";display:inline-block;margin-left:9px;font-size:13px;transform:translateY(-1px)}.hero-reference-theme .ai-order-submit:hover{border-color:#181b19;background:#181b19;transform:translateY(-1px)}.hero-reference-theme .ai-order-submit:active{transform:scale(.985)}
+    .hero-reference-theme .ai-workspace{border:1px solid rgba(18,21,19,.16);border-radius:10px;background:#fff;box-shadow:0 22px 54px rgba(18,22,19,.16),0 3px 10px rgba(18,22,19,.06)}.ai-workspace-head{border-bottom:0;border-radius:9px 9px 0 0;background:#171a18;color:#fff}.ai-workspace-brand{display:flex;align-items:center;gap:8px;color:#fff;font-size:11px;font-weight:800;letter-spacing:.05em}.ai-workspace-brand:before{content:"";width:6px;height:6px;border-radius:50%;background:#ff6a1b;box-shadow:0 0 0 4px rgba(255,106,27,.14)}.ai-workspace-steps{color:#7f8580}.ai-workspace-steps b{color:#555b56;font-weight:400}.ai-workspace-steps span{border-color:#444944;background:#242825;color:#929892}.ai-workspace-steps span.is-current{border-color:#ff5a00;background:#ff5a00;color:#fff;box-shadow:0 0 0 4px rgba(255,90,0,.13)}.ai-workspace-steps span.is-done{border-color:#5a605b;background:#353a36;color:#fff}.ai-workspace-close{border-radius:4px;color:#969c97;transition:background .18s ease,color .18s ease}.ai-workspace-close:hover{background:#2b302c;color:#fff}.ai-field{border-color:transparent;border-radius:4px;background:#f5f6f3;transition:border-color .18s ease,background .18s ease}.ai-field:hover{background:#f0f2ee}.ai-field:focus-within{border-color:rgba(255,90,0,.62);background:#fff}.ai-field span{color:#858b86;letter-spacing:.035em}.ai-field input{color:#222623;font-weight:720}.hero-reference-theme .ai-field input:focus-visible{box-shadow:none;background:transparent}.ai-view-actions{border-top-color:#eceeea;background:#fafbf9}.ai-primary,.ai-secondary{border-radius:4px;letter-spacing:.025em;transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s cubic-bezier(.22,1,.36,1)}.ai-primary{border-color:#ff5a00;background:#ff5a00}.ai-primary:hover{border-color:#171a18;background:#171a18;transform:translateY(-1px)}.ai-primary:active,.ai-secondary:active{transform:scale(.985)}.ai-secondary{border-color:#dfe2de;background:#fff;color:#353a36}.ai-secondary:hover{border-color:#aeb4af;background:#f6f7f5}.ai-route-summary{border-color:#e4e7e2;border-radius:4px;background:#f7f8f5}.ai-price-card{border:1px solid #ffe0ce;border-radius:4px;background:#fff4ed}.ai-price-card strong{font-family:"DIN Alternate","PingFang SC",sans-serif;font-weight:800}.ai-handoff-note{border-left:2px solid #2daf61;border-radius:0;background:#f1f8f3}.ai-success-mark{box-shadow:0 0 0 6px rgba(36,164,90,.08)}
+    @keyframes aiSignalSweep{0%{transform:translateX(0);opacity:0}18%{opacity:.9}72%{opacity:.72}100%{transform:translateX(520px);opacity:0}}@keyframes aiPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.78);opacity:.62}}@media(prefers-reduced-motion:reduce){.hero-reference-theme .ai-order:before,.ai-order-capabilities strong:before{animation:none!important}}
+    .hero-reference-theme .ai-order-submit:hover,.hero-reference-theme .ai-order-submit:focus-visible,.hero-reference-theme .ai-primary:hover,.hero-reference-theme .ai-primary:focus-visible{border-color:#e94f00;background:#e94f00;color:#fff}
+    /* Component-spec pass: readable type, 8px rhythm, UU-light workspace. */
+    .hero-reference-theme .ai-workspace{height:252px;border-color:rgba(23,27,24,.14);border-radius:10px;background:#fff;box-shadow:0 18px 44px rgba(22,26,23,.12),0 2px 8px rgba(22,26,23,.04)}.ai-workspace-head{height:44px;padding:0 14px;border-bottom:1px solid #ebece9;border-radius:9px 9px 0 0;background:#fff;color:#1d211e}.ai-workspace-brand{gap:9px;color:#202421;font-size:12.5px;font-weight:850;letter-spacing:.025em}.ai-workspace-brand:before{width:7px;height:7px;box-shadow:0 0 0 4px rgba(255,90,0,.1)}.ai-workspace-steps{gap:5px;color:#8b908c}.ai-workspace-steps b{color:#d1d4d0}.ai-workspace-steps span{width:19px;height:19px;border-color:#dfe2de;background:#f5f6f4;color:#858a86;font-size:10px}.ai-workspace-steps span.is-current{border-color:#ff5a00;background:#ff5a00;color:#fff;box-shadow:0 0 0 3px rgba(255,90,0,.1)}.ai-workspace-steps span.is-done{border-color:#bbbFbb;background:#fff;color:#555b56}.ai-workspace-close{width:28px;height:28px;margin-left:8px;color:#7f8580}.ai-workspace-close:hover{background:#f1f2ef;color:#222623}.ai-view-body{padding:12px 14px;overflow:hidden}.ai-user-brief{display:none}.ai-fields{grid-template-columns:1fr 1fr;gap:8px}.ai-field{min-height:43px;padding:7px 10px;border:1px solid #e5e7e3;border-radius:6px;background:#f8f9f7}.ai-field:hover{border-color:#d7dad6;background:#f6f7f5}.ai-field:focus-within{border-color:#ff9a61;background:#fff;box-shadow:0 0 0 3px rgba(255,90,0,.07)}.ai-field span{margin-bottom:3px;color:#7e847f;font-size:10px;line-height:1.15;letter-spacing:.02em}.ai-field input{height:18px;color:#262a27;font-size:12.5px;font-weight:680;line-height:18px}.ai-view-actions{height:52px;padding:7px 12px;border-top:1px solid #ebece9;background:#fbfcfa}.ai-primary,.ai-secondary{height:38px;padding:0 18px;border-radius:5px;font-size:13px;font-weight:760}.ai-quote-summary{grid-template-columns:minmax(0,1.35fr) minmax(168px,.65fr);gap:10px}.ai-route-summary{padding:10px 12px;border-color:#e4e7e3;border-radius:6px;background:#f8f9f7}.ai-route-summary strong{margin-bottom:7px;color:#252926;font-size:12.5px}.ai-route-row{grid-template-columns:24px 1fr;gap:7px;margin-top:6px;color:#535954;font-size:11.5px;line-height:1.35}.ai-route-row b{font-size:10px}.ai-price-card{padding:10px 12px;border-color:#ffd8c1;border-radius:6px;background:#fff4ed}.ai-price-card span{font-size:10.5px}.ai-price-card strong{margin:3px 0 7px;font-size:25px}.ai-price-detail{gap:3px;font-size:10px;line-height:1.25}.ai-handoff-layout{grid-template-columns:114px 1fr;gap:16px;padding:0 10px}.ai-handoff-qr{width:108px;height:108px;padding:6px;border-color:#e1e4e0;border-radius:6px}.ai-handoff-copy h3{margin-bottom:7px;font-size:17px}.ai-handoff-copy p{font-size:11.5px;line-height:1.55}.ai-handoff-note{margin-top:9px;padding:7px 9px;font-size:10.5px;line-height:1.4}.ai-success-mark{width:42px;height:42px;margin-bottom:8px;font-size:21px}.ai-success h3{font-size:17px}.ai-success p{margin-top:6px;font-size:11.5px}.ai-success-code{margin-top:7px;padding:4px 8px;font-size:10.5px}
+    @media(max-width:900px){.hero-reference-theme .ai-workspace{height:272px}.ai-view-body{overflow:auto}}
+    @media(max-width:560px){.hero-reference-theme .ai-workspace{height:318px}.ai-fields{gap:6px}.ai-field{min-height:39px;padding:5px 8px}.ai-quote-summary{grid-template-columns:1fr}.ai-price-card{display:grid;grid-template-columns:1fr auto;align-items:center}.ai-price-detail{grid-column:1/-1}.ai-handoff-layout{grid-template-columns:94px 1fr}.ai-handoff-qr{width:90px;height:90px}}
+    /* Agent Skill homepage demo — interactive, in-place and explicitly simulated. */
+    .hero-reference-theme .ai-order.is-open{transform:translateY(-78px)}.hero-reference-theme .ai-workspace{top:-1px;bottom:auto;height:360px;border-radius:12px;box-shadow:0 24px 64px rgba(21,25,22,.17),0 4px 14px rgba(21,25,22,.06)}.ai-workspace-head{height:56px;padding:0 16px;background:#171a18;border:0;color:#fff;border-radius:11px 11px 0 0}.ai-workspace-brand{display:grid;grid-template-columns:8px auto;column-gap:9px;align-items:center;color:#fff;font-size:12px}.ai-workspace-brand:before{grid-row:1/3;width:8px;height:8px;background:#ff5a00;box-shadow:0 0 0 4px rgba(255,90,0,.14)}.ai-workspace-brand small{display:block;margin-top:2px;color:#8f9690;font-size:9px;font-weight:600;letter-spacing:.05em}.ai-demo-pill{margin-left:12px;padding:4px 7px;border:1px solid #3b403c;border-radius:999px;color:#aeb5af;font-size:9px;font-weight:700;letter-spacing:.06em}.ai-workspace-steps{margin-left:auto;gap:0}.ai-workspace-steps b{width:20px;height:1px;background:#424743;font-size:0}.ai-workspace-steps span{width:auto;height:auto;padding:4px 7px;border:0;border-radius:3px;background:transparent;color:#747b75;font-size:9px;font-weight:720}.ai-workspace-steps span.is-current{border:0;background:#ff5a00;color:#fff;box-shadow:none}.ai-workspace-steps span.is-done{border:0;background:transparent;color:#d7dcd8}.ai-workspace-close{color:#7f8781}.ai-workspace-close:hover{background:#292d2a;color:#fff}.ai-view-body{padding:16px 18px;overflow:hidden}.ai-view-actions{height:58px;padding:9px 14px;background:#fafbf9}.ai-action-note{margin-right:auto;color:#858b86;font-size:10px}.ai-primary,.ai-secondary{height:40px}.ai-analysis-head{display:flex;align-items:center;gap:10px;margin-bottom:13px}.ai-analysis-icon{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#fff1e8;color:#ff5a00;font-size:11px;font-weight:900}.ai-analysis-copy strong{display:block;font-size:13px}.ai-analysis-copy span{display:block;margin-top:3px;color:#7d837e;font-size:10px}.ai-fields{grid-template-columns:1fr 1fr;gap:8px}.ai-field{min-height:54px;padding:8px 10px}.ai-field span{font-size:9px}.ai-field input{height:20px;font-size:12px}.ai-field[data-field="pickup"],.ai-field[data-field="dropoff"]{grid-column:auto}.ai-quote-summary{grid-template-columns:minmax(0,1.28fr) minmax(190px,.72fr);gap:12px}.ai-route-summary{position:relative;padding:14px 14px 12px;background:#f7f8f5}.ai-route-summary:after{content:"Agent Skill 已返回价格令牌";position:absolute;right:12px;top:13px;color:#9a9f9b;font-size:8px}.ai-route-summary strong{font-size:13px}.ai-route-row{margin-top:9px;font-size:11px}.ai-price-card{padding:14px;background:#fff2e9}.ai-price-card strong{font-size:30px}.ai-order-token{display:inline-block;margin-top:8px;padding:4px 6px;background:rgba(255,255,255,.72);color:#8e5e43!important;font-size:8px!important}.ai-handoff-layout{grid-template-columns:132px 1fr;gap:18px;padding:0 8px}.ai-handoff-qr{position:relative;width:124px;height:124px;padding:7px}.ai-handoff-qr:after{content:"演示";position:absolute;right:5px;bottom:5px;padding:3px 5px;background:#171a18;color:#fff;font-size:8px;font-weight:800}.ai-handoff-copy h3{font-size:18px}.ai-handoff-meta{display:flex;gap:14px;margin-top:10px;color:#626863;font-size:10px}.ai-handoff-meta strong{display:block;margin-bottom:2px;color:#292d2a;font-size:11px}.ai-handoff-note{margin-top:12px;border-left-color:#ff5a00;background:#fff5ee;color:#8b512f}.ai-matching{height:100%;display:grid;place-items:center;text-align:center}.ai-matching-ring{position:relative;width:62px;height:62px;margin:0 auto 13px;border:1px solid #ffd5bd;border-radius:50%}.ai-matching-ring:before,.ai-matching-ring:after{content:"";position:absolute;border-radius:50%}.ai-matching-ring:before{inset:8px;border:2px solid #ff5a00;border-right-color:transparent;animation:aiSpin .8s linear infinite}.ai-matching-ring:after{inset:25px;background:#ff5a00}.ai-matching strong{display:block;font-size:16px}.ai-matching span{display:block;margin-top:6px;color:#7c827d;font-size:11px}.ai-track-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:12px;height:100%}.ai-mini-map{position:relative;overflow:hidden;border:1px solid #e0e3df;border-radius:7px;background-color:#f2f4f0;background-image:linear-gradient(28deg,transparent 47%,rgba(216,220,215,.7) 48%,rgba(216,220,215,.7) 50%,transparent 51%),linear-gradient(118deg,transparent 44%,rgba(222,225,221,.78) 45%,rgba(222,225,221,.78) 47%,transparent 48%);background-size:72px 62px,94px 82px}.ai-map-route{position:absolute;left:46px;top:30px;width:150px;height:82px;border-left:3px solid #ff5a00;border-bottom:3px solid #ff5a00;border-radius:0 0 0 26px;transform:rotate(-8deg)}.ai-map-point{position:absolute;width:12px;height:12px;border:3px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.18)}.ai-map-point.start{left:39px;top:25px;background:#202421}.ai-map-point.end{left:188px;top:103px;background:#2daf61}.ai-runner-dot{position:absolute;left:110px;top:71px;width:28px;height:28px;display:grid;place-items:center;border:3px solid #fff;border-radius:50%;background:#ff5a00;color:#fff;box-shadow:0 5px 14px rgba(255,90,0,.3);font-size:10px;font-weight:900;animation:aiRunnerFloat 1.5s ease-in-out infinite}.ai-map-label{position:absolute;padding:4px 6px;background:rgba(255,255,255,.94);box-shadow:0 3px 10px rgba(20,24,21,.08);color:#4d534e;font-size:8px}.ai-map-label.pickup{left:17px;top:10px}.ai-map-label.dropoff{right:12px;bottom:12px}.ai-track-panel{padding:12px 13px;border:1px solid #e3e6e2;border-radius:7px;background:#fafbf9}.ai-track-status{display:inline-flex;align-items:center;gap:6px;color:#248b4d;font-size:9px;font-weight:800}.ai-track-status:before{content:"";width:6px;height:6px;border-radius:50%;background:#2daf61;box-shadow:0 0 0 4px rgba(45,175,97,.1)}.ai-track-panel h3{margin:9px 0 4px;font-size:16px}.ai-track-panel>p{color:#747a75;font-size:10px}.ai-runner-card{display:flex;align-items:center;gap:9px;margin-top:12px;padding-top:11px;border-top:1px solid #e4e7e3}.ai-runner-avatar{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#1b1e1c;color:#ff6a1b;font-size:11px;font-weight:900}.ai-runner-card strong{display:block;font-size:11px}.ai-runner-card span{display:block;margin-top:2px;color:#7d837e;font-size:9px}.ai-track-time{margin-left:auto!important;color:#ff5a00!important;font-size:11px!important;font-weight:850}.ai-track-code{display:block;margin-top:10px;color:#959a96;font-size:8px}.ai-input-error{position:absolute;left:18px;bottom:-24px;color:#c74400;font-size:10px}.ai-order-form{position:relative}@keyframes aiSpin{to{transform:rotate(360deg)}}@keyframes aiRunnerFloat{50%{transform:translateY(-4px)}}
+    .hero-reference-theme .ai-order-foot span:before{content:"✦";width:22px;height:22px;border-radius:50%;background:#fff0e7;color:#ff5a00;font-size:13px;font-weight:900;box-shadow:0 0 0 4px rgba(255,90,0,.05)}
+    .hero-reference-theme .ai-order-capabilities strong{font-size:13px;font-weight:900}.hero-reference-theme .ai-order-capabilities span{padding-left:12px;color:#454b46;font-size:12px;font-weight:780;letter-spacing:0}
+    .hero-reference-theme .ai-workspace-brand{font-size:13px}.hero-reference-theme .ai-workspace-brand small{font-size:10px}.hero-reference-theme .ai-workspace-steps span{padding:5px 8px;font-size:11px;font-weight:800}.hero-reference-theme .ai-workspace-steps b{width:12px}.hero-reference-theme .ai-route-summary:after{content:none}.hero-reference-theme .ai-route-summary strong{margin-bottom:12px;color:#171a18;font-size:15px}.hero-reference-theme .ai-route-row{grid-template-columns:27px 1fr;margin-top:10px;color:#303531;font-size:13px;line-height:1.45}.hero-reference-theme .ai-route-row b{font-size:11px}.hero-reference-theme .ai-price-card>span:first-child{color:#4e554f;font-size:12px;font-weight:700}.hero-reference-theme .ai-price-card strong{margin:5px 0 10px;font-size:32px}.hero-reference-theme .ai-price-detail{gap:5px;color:#4e554f;font-size:11px;line-height:1.35}.hero-reference-theme .ai-order-token{margin-top:10px;padding:5px 7px;color:#8a4b29!important;font-size:9px!important;font-weight:700}.hero-reference-theme .ai-handoff-copy h3{font-size:20px}.hero-reference-theme .ai-handoff-copy p{color:#4e544f;font-size:12px;line-height:1.65}.hero-reference-theme .ai-handoff-meta{font-size:11px}.hero-reference-theme .ai-handoff-meta strong{font-size:13px}
+    .hero-reference-theme .ai-workspace-brand{display:block;min-width:178px;color:#fff;line-height:1.15}.hero-reference-theme .ai-workspace-brand:before{display:none}.hero-reference-theme .ai-workspace-brand small{margin-top:4px;line-height:1.2}.hero-reference-theme .ai-workspace-head{padding-left:18px}
+    @media(max-width:900px){.hero-reference-theme .ai-workspace{height:390px}.ai-workspace-steps span{padding:4px}.ai-workspace-steps b{width:8px}.ai-track-layout{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.hero.hero-reference-theme,.hero.hero-reference-theme.ai-active{height:790px;background:#efefef}.hero-reference-theme:after{display:block;z-index:1;background:rgba(239,239,239,.9)}.hero-reference-theme>img:first-child{height:790px;opacity:.42;object-position:68% bottom}.hero-reference-theme .hero-runner-v2{display:none!important}.hero-reference-theme .shell{align-items:flex-start}.hero-reference-theme .hero-copy{padding:42px 0 0}.hero-reference-theme .hero-kicker{margin-bottom:18px}.hero-reference-theme h1{font-size:34px}.hero-reference-theme p{font-size:14px;line-height:1.65}.hero-reference-theme .hero-bottom{margin-top:18px}.hero-reference-theme .ai-order{margin-top:22px}.hero-reference-theme .ai-order.is-open{transform:translateY(-14px)}.hero-reference-theme .ai-workspace{height:410px}.ai-workspace-head{height:52px}.ai-workspace-brand{font-size:10px}.ai-workspace-brand small{font-size:8px}.ai-demo-pill{display:none}.ai-workspace-steps span{font-size:0;padding:0;width:18px;height:18px;border:1px solid #434844;border-radius:50%}.ai-workspace-steps span:after{content:attr(data-step);font-size:9px}.ai-workspace-steps span.is-current{border-color:#ff5a00}.ai-view-body{padding:10px}.ai-analysis-head{margin-bottom:8px}.ai-fields{grid-template-columns:1fr;gap:5px}.ai-field{min-height:43px;padding:5px 8px}.ai-quote-summary,.ai-track-layout{grid-template-columns:1fr}.ai-route-summary:after{display:none}.ai-handoff-layout{grid-template-columns:86px 1fr;gap:10px;padding:0}.ai-handoff-qr{width:82px;height:82px}.ai-handoff-copy h3{font-size:15px}.ai-handoff-copy p{font-size:9px}.ai-handoff-meta{gap:8px;margin-top:6px}.ai-handoff-note{margin-top:7px;padding:5px 7px}.ai-mini-map{min-height:118px}.ai-action-note{display:none}.ai-track-panel{padding:8px}.ai-runner-card{margin-top:8px;padding-top:8px}.ai-view-actions{height:54px}}
+    /* AI order demo legibility and interaction polish */
+    .hero-reference-theme .ai-analysis-icon{width:32px;height:32px;font-size:16px}.hero-reference-theme .ai-analysis-copy{min-width:0}.hero-reference-theme .ai-analysis-copy strong{color:#1e221f;font-size:14px}.hero-reference-theme .ai-analysis-copy span{margin-top:4px;color:#4a504b;font-size:12px;font-weight:620;line-height:1.4}
+    .hero-reference-theme .ai-field:focus-within{border-color:#ff7a33;background:#fff;box-shadow:0 0 0 2px rgba(255,90,0,.1)}.hero-reference-theme .ai-field input:focus-visible{outline:none!important;box-shadow:none!important;background:transparent}.hero-reference-theme .ai-field input::placeholder{color:#9ba19c;font-weight:560}.hero-reference-theme .ai-field.is-invalid{border-color:#e64b00;background:#fff9f5;box-shadow:0 0 0 2px rgba(230,75,0,.1)}
+    .hero-reference-theme .ai-quote-summary{grid-template-columns:minmax(0,1.35fr) minmax(184px,.65fr);gap:14px}.hero-reference-theme .ai-route-summary{padding:16px;border-color:#dfe3de;background:#fff}.hero-reference-theme .ai-route-summary strong{margin-bottom:14px;font-size:17px}.hero-reference-theme .ai-route-row{grid-template-columns:27px 1fr;align-items:center;gap:10px;margin-top:10px;color:#202521;font-size:14px;font-weight:760;line-height:1.35}.hero-reference-theme .ai-route-row b{width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:#fff0e7;color:#e75000;font-size:12px}.hero-reference-theme .ai-price-card{display:flex;flex-direction:column;align-items:flex-start;padding:16px;border-color:#ffc9a9;background:#fff7f2}.hero-reference-theme .ai-price-card>span:first-child{font-size:13px}.hero-reference-theme .ai-price-card>strong{margin:6px 0 15px;font-size:36px}.hero-reference-theme .ai-price-card>strong small{font-size:.52em;font-weight:800;vertical-align:.18em}.hero-reference-theme .ai-price-detail{width:100%;gap:9px;color:#303631;font-size:13px}.hero-reference-theme .ai-price-detail span{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:8px;width:100%}.hero-reference-theme .ai-price-detail em{color:#59605a;font-style:normal;text-align:left}.hero-reference-theme .ai-price-detail b{color:#202521;font-size:13px;font-weight:850;text-align:left}
+    .ai-order-code{display:block;margin-top:4px;color:#656c66;font-size:11px;font-weight:680}.ai-payment-amount{display:flex;align-items:baseline;justify-content:flex-start;gap:12px;margin-top:12px;padding:9px 12px;border-left:3px solid #ff5a00;background:#fff3eb}.ai-payment-amount span{color:#505751;font-size:12px;font-weight:760}.ai-payment-amount strong{color:#ff5a00;font:850 27px/1.05 "DIN Alternate","PingFang SC",sans-serif;letter-spacing:-.02em}.hero-reference-theme .ai-handoff-copy>p{margin-top:11px}
+    .hero-reference-theme .ai-track-status{font-size:11px}.hero-reference-theme .ai-track-panel h3{font-size:18px}.hero-reference-theme .ai-track-panel>p{font-size:12px}.hero-reference-theme .ai-runner-card strong{font-size:13px}.hero-reference-theme .ai-runner-card span{font-size:11px}.hero-reference-theme .ai-track-time{font-size:13px!important}.hero-reference-theme .ai-track-code{font-size:10px}
+    .ai-runner-avatar{position:relative;width:48px;height:48px;flex:0 0 48px;overflow:hidden;border:2px solid #fff;border-radius:50%;background:#fff3ea;box-shadow:0 0 0 1px #ffd1b8;color:transparent}.hero-reference-theme .ai-runner-avatar img,.hero-reference-theme .ai-runner-dot img{position:static!important;inset:auto!important;display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;transform:scale(1.35)!important}
+    .hero-reference-theme .ai-runner-dot{width:36px;height:36px;padding:0;overflow:hidden;border:3px solid #fff;background:#fff3ea;box-shadow:0 5px 14px rgba(255,90,0,.28)}
+    .hero-reference-theme .ai-map-label{padding:8px 10px;border:1px solid #d4d9d4;border-radius:5px;background:#fff;color:#171b18;font-size:12px;font-weight:850;line-height:1;box-shadow:0 4px 12px rgba(20,24,21,.1)}.hero-reference-theme .ai-map-label.pickup{left:8px;top:8px}.hero-reference-theme .ai-map-label.dropoff{right:8px;bottom:8px}
+    .hero-reference-theme .ai-map-label.pickup{left:9px;top:7px}.hero-reference-theme .ai-map-label.pickup:after,.hero-reference-theme .ai-map-label.dropoff:before{display:none}.hero-reference-theme .ai-map-point,.hero-reference-theme .ai-map-route{display:none}.ai-map-route-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+    .hero-reference-theme .hero-service-mark{display:inline-flex;align-items:center;gap:14px;margin:0 0 22px;vertical-align:middle}.hero-reference-theme .hero-service-mark img{position:static!important;inset:auto!important;display:block!important;width:124px!important;height:auto!important;object-fit:contain!important;transform:none!important}.hero-reference-theme .hero-service-mark span{display:flex;align-items:center;min-height:26px;padding-left:14px;border-left:1px solid #c9cdca;color:#303531;font-size:14px;font-weight:800;letter-spacing:.04em}
+    .hero-reference-theme .ai-workspace-head{border-bottom:1px solid #eadfd8;background:#fff7f2;color:#202421}.hero-reference-theme .ai-workspace-brand{color:#202421}.hero-reference-theme .ai-workspace-brand small{color:#666d67}.hero-reference-theme .ai-workspace-steps{color:#343a35}.hero-reference-theme .ai-workspace-steps span{padding:6px 7px;color:#343a35;font-size:12px;font-weight:820;letter-spacing:.01em}.hero-reference-theme .ai-workspace-steps b{width:9px;background:#c8bbb3}.hero-reference-theme .ai-workspace-steps span.is-done{color:#343a35}.hero-reference-theme .ai-workspace-steps span.is-current{background:#ff5a00;color:#fff}.hero-reference-theme .ai-workspace-close{color:#555c56}.hero-reference-theme .ai-workspace-close:hover{background:#f4e9e2;color:#202421}
+    .hero-reference-theme .ai-field{min-height:64px;padding:9px 12px}.hero-reference-theme .ai-field span{margin-bottom:5px;color:#59605a;font-size:12px;font-weight:720;letter-spacing:0}.hero-reference-theme .ai-field input{height:25px;color:#171b18;font-size:16px;font-weight:800;line-height:25px}.hero-reference-theme .ai-action-note{color:#505751;font-size:12px;font-weight:680}.hero-reference-theme .ai-view-actions{padding-left:14px}
+    .hero-reference-theme .ai-track-panel{padding:14px 15px;background:#fff}.hero-reference-theme .ai-track-status{display:flex}.hero-reference-theme .ai-track-panel h3{margin:12px 0 5px}.hero-reference-theme .ai-track-panel>p{color:#5d645e}.hero-reference-theme .ai-runner-card{gap:10px;margin-top:13px;padding:10px;border:1px solid #e2e6e1;border-radius:7px;background:#fafbf9}.hero-reference-theme .ai-track-code{margin-top:9px;color:#747b75}
+    @media(max-width:560px){.ai-payment-amount{margin-top:8px;padding:6px 9px}.ai-payment-amount strong{font-size:22px}.hero-reference-theme .ai-track-panel h3{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){.ai-matching-ring:before,.ai-runner-dot{animation:none!important}}
+    /* Agent Skill accurate flow: first-use auth → quote → create → conditional payment → delivery. */
+    .hero-reference-theme .ai-order.is-open{transform:translateY(-66px)}.hero-reference-theme .ai-workspace{height:340px}.hero-reference-theme .ai-workspace-brand{min-width:100px;color:#171b18;font-size:14px;font-weight:900}.hero-reference-theme .ai-workspace-steps{min-width:0}.hero-reference-theme .ai-workspace-steps span{padding:6px 5px;color:#343a35;font-size:12px;font-weight:850}.hero-reference-theme .ai-workspace-steps span.is-current{border-radius:4px}.hero-reference-theme .ai-workspace-steps b{width:auto;height:auto;margin:0 2px;background:none;color:#9b928c;font-size:10px;font-weight:850;line-height:1}
+    .ai-auth-card{height:100%;display:flex;flex-direction:column;justify-content:flex-start;padding:2px 6px}.ai-auth-eyebrow{display:inline-flex;align-items:center;gap:7px;width:max-content;margin-bottom:7px;padding:4px 8px;border-radius:4px;background:#fff0e7;color:#db4c00;font-size:11px;font-weight:850}.ai-auth-card h3{margin:0;color:#171b18;font-size:20px}.ai-auth-card>p{margin:6px 0 10px;color:#59605a;font-size:12px;line-height:1.5}.ai-auth-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ai-auth-code-wrap{display:grid;grid-template-columns:1fr auto;gap:7px}.ai-code-send{min-width:92px;border:1px solid #ffd0b6;border-radius:6px;background:#fff7f2;color:#dd4d00;font-size:12px;font-weight:800;cursor:pointer}.ai-code-send:hover{border-color:#ff8d4c;background:#fff1e8}.ai-auth-fields .ai-field{min-height:58px}.ai-auth-fields .ai-field input{font-size:15px}
+    .ai-create-layout{display:grid;grid-template-columns:164px 1fr;gap:14px;height:100%}.ai-create-amount{display:flex;flex-direction:column;justify-content:center;padding:16px;border-left:3px solid #ff5a00;border-radius:6px;background:#fff3eb}.ai-create-amount span{color:#555c56;font-size:12px;font-weight:720}.ai-create-amount strong{margin:7px 0 9px;color:#ff5a00;font:850 30px/1 "DIN Alternate","PingFang SC",sans-serif}.ai-create-amount small{color:#666d67;font-size:10px;line-height:1.5}.ai-create-copy{display:flex;flex-direction:column;justify-content:center}.ai-create-copy h3{margin:0;color:#171b18;font-size:18px}.ai-create-copy>p{margin:6px 0 10px;color:#5e655f;font-size:11px;line-height:1.5}.ai-create-copy .ai-field{min-height:66px;background:#f8f9f7}.ai-create-copy .ai-field input{font-size:16px}.ai-balance-warning{color:#d94b00;font-weight:800}.ai-cancelled-mark{background:#fff0e7;color:#e75000;box-shadow:0 0 0 6px rgba(255,90,0,.08)}
+    @media(max-width:560px){.hero-reference-theme .ai-order.is-open{transform:translateY(-14px)}.hero-reference-theme .ai-workspace{height:430px}.hero-reference-theme .ai-workspace-brand{min-width:76px}.ai-auth-fields{grid-template-columns:1fr}.ai-create-layout{grid-template-columns:1fr}.ai-create-amount{padding:10px}.ai-create-amount strong{margin:4px 0;font-size:25px}.ai-create-copy>p{margin-bottom:6px}}
   </style>
 </head>
 <body>
-  <header class="top" id="top"><div class="shell"><a class="brand-logo" href="#top" aria-label="UU跑腿首页"><img src="assets/uu-logo.png" alt="UU跑腿"></a><nav class="nav"><a class="active" href="#top">首页</a><a>服务介绍</a><a>AI下单</a><a>开放平台</a><a>UU家政</a><a>UU货运</a><a>加入我们</a><a>关于UU</a></nav><div class="top-actions"><a class="nav-download">下载APP</a><a class="nav-edition enterprise">企业版</a><a class="nav-edition merchant">商家版</a></div></div></header>
+  <header class="top" id="top"><div class="shell"><a class="brand-logo" href="#top" aria-label="UU跑腿首页"><img src="assets/uu-logo.png" alt="UU跑腿"></a><nav class="nav"><a class="active" href="#top">首页</a><a href="services/">服务介绍</a><a>AI下单</a><a href="https://open.uupt.com/">开放平台</a><a href="https://daojia.uupt.com/#/">UU家政</a><a href="https://huoyun.uupt.com/">UU货运</a><a href="join/">加入我们</a><a href="about/">关于UU</a></nav><div class="top-actions"><a class="nav-download" href="#order">下载APP</a><a class="nav-edition enterprise" href="https://es.uupt.com/">企业版</a><a class="nav-edition merchant" href="https://shangjia.uupt.com/index.html#/home/login">商家版</a></div></div></header>
 
   <main>
-    <section class="hero hero-reference-theme"><img src="assets/ai-order-hero-clean-runner-v2.png" alt="高清UU跑男与橙色UU品牌图形"><div class="shell"><div class="hero-copy"><div class="hero-kicker"><strong>UU跑腿</strong><span>·</span><span>AI在线下单</span></div><h1>同城急事 一句话下单<br>专人直送 安心速达</h1><div class="hero-bottom"><p>说出取送需求，AI 自动识别地址、物品与时效，<br>快速生成订单，跑男专人直送。</p><div class="ai-order" id="ai-order"><div class="ai-order-head"><span class="ai-order-status"></span><strong>UU AI 智能下单</strong><span>需求已安全连接</span></div><div class="ai-order-messages" aria-live="polite"></div><form class="ai-order-form"><input class="ai-order-input" aria-label="描述跑腿需求" value="帮我从楷林国际取一份文件，送到民航路地铁站" autocomplete="off"><button class="ai-order-submit" type="submit">立即下单</button></form></div><div class="ai-order-foot"><span>AI 已识别取送地址、物品和时效，可直接下单</span></div></div></div></div></section>
+    <section class="hero hero-reference-theme"><img src="assets/ai-order-hero-clean-runner-v2.png" alt="高清UU跑男与橙色UU品牌图形"><div class="shell"><div class="hero-copy"><div class="hero-service-mark"><img src="assets/uu-logo.png" alt="UU跑腿"><span>城市即时服务</span></div><h1>同城急事 一句话下单<br>专人直送 安心速达</h1><div class="hero-bottom"><p>一句话描述需求，AI 自动识别地址、物品与时效并生成订单。</p><div class="ai-order" id="ai-order"><div class="ai-order-head"><span class="ai-order-status"></span><strong>AI 智能下单</strong><span>需求已安全连接</span></div><div class="ai-order-messages" aria-live="polite"></div><form class="ai-order-form"><input class="ai-order-input" aria-label="描述跑腿需求" value="帮我从楷林国际取一份文件，送到民航路地铁站" autocomplete="off"><button class="ai-order-submit" type="submit">立即下单</button></form></div><div class="ai-order-foot"><span>识别结果可修改，价格确认后再发单</span></div></div></div></div></section>
 
-    <section class="brand-statement"><div class="shell"><div class="statement-grid"><h2 class="statement-title">我们赶的不只是时间，<br>是城市里每一件<em>不能耽搁的小事</em></h2><div><p class="statement-copy">UU跑腿连接城市中的即时需求与专业服务者。有人需要，有人响应；从接单到交付，每一步都清楚、可靠。</p><div class="statement-note"><span>UU BRAND PROMISE</span><span>可靠行动</span></div></div></div></div></section>
+    <section class="brand-statement"><div class="shell"><div class="statement-grid"><h2 class="statement-title">我们赶的不只是时间，<br>是城市里每一件<em>不能耽搁的小事</em></h2><div><p class="statement-copy">UU跑腿连接每一份即时需求与专业跑男。从发出需求到完成交付，进展看得见，托付更安心。</p><div class="statement-note"><span>UU 服务承诺</span><span>及时响应 · 可靠交付</span></div></div></div></div></section>
 
     <section class="cap-strip"><div class="shell cap-grid"><div class="cap"><span>01</span><h3>城市服务网络</h3><p>持续连接用户、跑男与商家，承接多样的同城即时需求。</p></div><div class="cap"><span>02</span><h3>真实服务团队</h3><p>清晰身份、统一形象、明确任务，专业完成每一次服务。</p></div><div class="cap"><span>03</span><h3>全过程可见</h3><p>服务人员、任务状态和交付节点均可及时查看。</p></div><div class="cap"><span>04</span><h3>多业务协同</h3><p>个人跑腿、商家配送与开放能力形成完整服务体系。</p></div></div></section>
 
-    <section class="section business" id="business"><div class="shell"><div class="heading-row"><h2>服务城市生活，<br>也服务每一门生意</h2><p>无论是临时取送、帮买代办，还是门店配送，打开UU跑腿，城市里的急事都能更快得到回应。</p></div><div class="business-grid"><article class="business-card" id="uu-home"><img src="assets/BUK02529.jpg" alt="个人跑腿服务"><div class="business-content"><div><h3>个人跑腿服务</h3><p>取送、帮买、代办，回应生活中的临时需求</p></div><b>↗</b></div></article><article class="business-card" id="uu-freight"><img src="assets/BUK03082.jpg" alt="商家即时配送"><div class="business-content"><div><h3>商家即时配送</h3><p>为门店订单提供稳定、灵活的配送支持</p></div><b>↗</b></div></article><article class="business-card"><img src="assets/BUK01884.jpg" alt="开放平台"><div class="business-content"><div><h3>开放能力与合作</h3><p>连接更多平台和业务场景</p></div><b>↗</b></div></article></div></div></section>
+    <section class="section business" id="business"><div class="shell"><div class="heading-row"><h2>服务城市生活，<br>也服务每一门生意</h2><p>无论是临时取送、帮买代办，还是门店配送，打开UU跑腿，城市里的急事都能更快得到回应。</p></div><div class="business-grid"><a class="business-card" id="uu-home" href="services/"><img src="assets/BUK02529.jpg" alt="个人跑腿服务"><div class="business-content"><div><h3>个人跑腿服务</h3><p>取送、帮买、代办，回应生活中的临时需求</p></div><b>↗</b></div></a><a class="business-card" id="uu-freight" href="https://shangjia.uupt.com/index.html#/home/login"><img src="assets/BUK03082.jpg" alt="商家即时配送"><div class="business-content"><div><h3>商家即时配送</h3><p>为门店订单提供稳定、灵活的配送支持</p></div><b>↗</b></div></a><a class="business-card" href="https://open.uupt.com/"><img src="assets/BUK01884.jpg" alt="开放平台"><div class="business-content"><div><h3>开放能力与合作</h3><p>连接更多平台和业务场景</p></div><b>↗</b></div></a></div></div></section>
 
     <section class="service-guarantee" id="guarantee" aria-label="UU跑腿服务保障"><div class="shell"><header class="service-guarantee-copy"><h2>从下单到送达，全程有保障</h2><p>响应、交付、隐私与售后，每一步都有人认真负责</p></header><div class="service-guarantee-scroll"><img src="assets/uu-service-guarantee-icons-v1.png" alt="快速响应、专人服务、隐私保护、全程保障" loading="lazy" decoding="async"></div></div></section>
 
@@ -59,14 +109,14 @@
 
     <section class="section city"><div class="shell"><div class="heading-row"><h2>UU正在城市里行动</h2><p>药店、写字楼、社区、商场和门店，每一张画面都来自具体的任务，不用抽象的速度符号代替真实服务。</p></div><div class="city-gallery"><div class="city-img"><img src="assets/BUK03184.jpg"><span>药店核对与取药</span></div><div class="city-img"><img src="assets/BUK01884.jpg"><span>办公文件交付</span></div><div class="city-img"><img src="assets/BUK03082.jpg"><span>商超临时采购</span></div><div class="city-img"><img src="assets/BUK02913.jpg"><span>门店取件服务</span></div><div class="city-img"><img src="assets/BUK01996.jpg"><span>重要物品交付</span></div></div></div></section>
 
-    <section class="cooperate" id="cooperate"><div class="shell"><div class="coop-grid"><div class="coop-lead"><h2>让更多城市需求，<br>得到及时回应</h2><p>UU持续连接用户、商家、服务者与合作伙伴，建设更可靠的同城即时服务网络。</p></div><div class="coop-list"><a class="coop-item" id="merchant-coop"><div><h3>成为商家客户</h3><p>获得稳定、灵活的即时配送服务</p></div><b>↗</b></a><a class="coop-item" id="open-platform"><div><h3>接入开放平台</h3><p>将UU同城服务接入现有业务</p></div><b>↗</b></a><a class="coop-item" id="join-us"><div><h3>加入UU跑男</h3><p>用专业服务回应城市需求</p></div><b>↗</b></a></div></div></div></section>
+    <section class="cooperate" id="cooperate"><div class="shell"><div class="coop-grid"><div class="coop-lead"><h2>让更多城市需求，<br>得到及时回应</h2><p>UU持续连接用户、商家、服务者与合作伙伴，建设更可靠的同城即时服务网络。</p></div><div class="coop-list"><a class="coop-item" id="merchant-coop" href="https://shangjia.uupt.com/index.html#/home/login"><div><h3>成为商家客户</h3><p>获得稳定、灵活的即时配送服务</p></div><b>↗</b></a><a class="coop-item" id="open-platform" href="https://open.uupt.com/"><div><h3>接入开放平台</h3><p>将UU同城服务接入现有业务</p></div><b>↗</b></a><a class="coop-item" id="join-us" href="https://www.uupt.com/join/driver"><div><h3>加入UU跑男</h3><p>用专业服务回应城市需求</p></div><b>↗</b></a></div></div></div></section>
 
     <section class="closing" id="order" aria-label="下载UU跑腿App及合作入口"><img class="closing-desktop" src="assets/uu-download-channels-v1.png" alt="随时随地，马上找UU。下载UU跑腿App，或打开微信和支付宝小程序下单，也可进入骑手招募、商家合作和开放平台" loading="lazy" decoding="async" width="1774" height="887"><div class="closing-mobile" aria-hidden="true"><div class="closing-mobile-panel"><img src="assets/uu-download-channels-v1.png" alt="" loading="lazy" decoding="async" width="1774" height="887"></div><div class="closing-mobile-panel"><img src="assets/uu-download-channels-v1.png" alt="" loading="lazy" decoding="async" width="1774" height="887"></div></div></section>
   </main>
 
   <div class="order-modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-modal-title" aria-hidden="true"><div class="order-dialog"><button class="order-close" type="button" aria-label="关闭二维码">×</button><span class="order-badge">微信扫码下单</span><div class="order-qr"><img class="order-qr-code" src="assets/uu-mini-program-order-code.png" alt="UU跑腿微信小程序下单码"></div><h2 id="order-modal-title">扫码，马上找UU</h2><p>打开微信扫一扫，进入UU跑腿下单页面</p><div class="order-tip"><span>填写地址</span><span>确认需求</span><span>立即呼叫</span></div></div></div>
 
-  <footer id="about"><div class="shell"><div class="footer-grid"><div><div class="logo">UU跑腿<small style="color:#7f847f">同城急事 · 找UU跑腿</small></div><p class="footer-desc">连接城市即时需求与专业服务者，让每一件不能耽搁的小事得到及时回应。</p></div><div><h4>服务业务</h4><a>个人跑腿</a><a>商家配送</a><a>开放平台</a></div><div><h4>合作生态</h4><a>商家合作</a><a>开放接入</a><a>加入跑男</a></div><div><h4>关于UU</h4><a>品牌介绍</a><a>加入我们</a><a>联系我们</a></div><div><h4>帮助支持</h4><a>服务说明</a><a>常见问题</a><a>用户协议</a></div></div><div class="foot-bottom"><span>© UU跑腿官网首页改版视觉概念</span><span>隐私政策 · 平台规则 · 法律声明</span></div></div></footer>
+  <footer id="about"><div class="shell"><div class="footer-grid"><div><div class="logo">UU跑腿<small style="color:#7f847f">同城急事 · 找UU跑腿</small></div><p class="footer-desc">连接城市即时需求与专业服务者，让每一件不能耽搁的小事得到及时回应。</p></div><div><h4>服务业务</h4><a href="services/">个人跑腿</a><a href="https://shangjia.uupt.com/index.html#/home/login">商家配送</a><a href="https://open.uupt.com/">开放平台</a></div><div><h4>合作生态</h4><a href="https://shangjia.uupt.com/index.html#/home/login">商家合作</a><a href="https://open.uupt.com/">开放接入</a><a href="join/driver/">加入跑男</a></div><div><h4>关于UU</h4><a href="about/">品牌介绍</a><a href="join/">加入我们</a><a href="about/contact/">联系我们</a></div><div><h4>帮助支持</h4><a href="services/">服务说明</a><a href="about/faq/">常见问题</a><a href="limit-content/">用户协议</a></div></div><div class="foot-bottom"><span>© UU跑腿官网首页改版视觉概念</span><span><a href="limit-content/">隐私政策 · 平台规则 · 法律声明</a></span></div></div></footer>
   <script>
     (() => {
       const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -266,9 +316,8 @@
     (() => {
       const form = document.querySelector('.ai-order-form');
       const order = document.querySelector('.ai-order');
-      const messages = document.querySelector('.ai-order-messages');
       const hero = document.querySelector('.hero-reference-theme');
-      if (!form || !order || !messages || !hero) return;
+      if (!form || !order || !hero) return;
       const heroBackdrop = hero.querySelector(':scope > img:first-child');
       if (heroBackdrop) {
         heroBackdrop.src = 'assets/ai-order-hero-u-transparent-v2.png';
@@ -284,31 +333,263 @@
       if (!order.querySelector('.ai-order-capabilities')) {
         const capabilities = document.createElement('div');
         capabilities.className = 'ai-order-capabilities';
-        capabilities.innerHTML = '<strong>UU跑腿在线下单助手</strong><span>AI识别</span><span>安全验证</span><span>实时询价</span>';
+        capabilities.innerHTML = '<strong>AI 智能发单</strong><span>手机号认证</span><span>地址识别</span><span>实时询价</span><span>订单追踪</span>';
         order.insertBefore(capabilities, form);
+      }
+      if (!order.querySelector('.ai-workspace')) {
+        order.insertAdjacentHTML('beforeend', `
+          <section class="ai-workspace" aria-label="AI下单流程">
+            <header class="ai-workspace-head">
+              <strong class="ai-workspace-brand">AI 帮你发单</strong>
+              <div class="ai-workspace-steps" aria-label="下单进度">
+                <span data-step="1">1 认证</span><b>›</b><span data-step="2">2 识别</span><b>›</b><span data-step="3">3 询价</span><b>›</b><span data-step="4">4 支付</span><b>›</b><span data-step="5">5 配送</span>
+              </div>
+              <button class="ai-workspace-close" type="button" aria-label="收起下单流程">×</button>
+            </header>
+            <div class="ai-view" data-view="auth">
+              <div class="ai-view-body">
+                <div class="ai-auth-card"><span class="ai-auth-eyebrow">第 1 步 · 仅首次使用</span><h3>手机号登录并授权</h3><p>验证下单人身份并完成服务授权。验证成功后自动保存，后续发单无需重复登录。</p><div class="ai-auth-fields"><label class="ai-field" data-auth-field="userPhone"><span>下单人手机号</span><input value="13800138000" inputmode="tel" aria-label="下单人手机号"></label><div class="ai-auth-code-wrap"><label class="ai-field" data-auth-field="smsCode"><span>短信验证码</span><input value="123456" inputmode="numeric" aria-label="短信验证码"></label><button class="ai-code-send" type="button">获取验证码</button></div></div></div>
+              </div>
+              <div class="ai-view-actions"><span class="ai-action-note">演示中已填入验证信息</span><button class="ai-primary ai-verify-user" type="button">验证并继续</button></div>
+            </div>
+            <div class="ai-view" data-view="review">
+              <div class="ai-view-body">
+                <div class="ai-analysis-head"><span class="ai-analysis-icon">✦</span><div class="ai-analysis-copy"><strong>需求已解析，请确认关键信息</strong><span class="ai-user-text"></span></div></div>
+                <div class="ai-fields">
+                  <label class="ai-field" data-field="pickup"><span>取件地址</span><input value="楷林国际" aria-label="取件地址"></label>
+                  <label class="ai-field" data-field="dropoff"><span>收件地址</span><input value="民航路地铁站" aria-label="收件地址"></label>
+                  <label class="ai-field" data-field="item"><span>物品</span><input value="文件" aria-label="物品"></label>
+                  <label class="ai-field" data-field="receiverPreview"><span>收件人手机号</span><input value="" placeholder="待补充" inputmode="tel" aria-label="收件人手机号"></label>
+                </div>
+              </div>
+              <div class="ai-view-actions"><span class="ai-action-note">城市已由地址识别；手机号在创建订单时提交</span><button class="ai-secondary ai-edit-demand" type="button">重新描述</button><button class="ai-primary ai-get-quote" type="button">确认并询价</button></div>
+            </div>
+            <div class="ai-view" data-view="quote">
+              <div class="ai-view-body">
+                <div class="ai-quote-summary">
+                  <div class="ai-route-summary"><strong>帮取帮送 · <span data-summary="item">文件</span></strong><div class="ai-route-row"><b>取</b><span data-summary="pickup">楷林国际</span></div><div class="ai-route-row"><b>送</b><span data-summary="dropoff">民航路地铁站</span></div><div class="ai-route-row"><b>时</b><span>立即取件 · 预计 37 分钟送达</span></div></div>
+                  <div class="ai-price-card"><span>预估配送费</span><strong><small>¥</small>18.5</strong><div class="ai-price-detail"><span><em>配送距离</em><b>4.2 公里</b></span><span><em>基础配送费</em><b>¥16.0</b></span><span><em>距离附加费</em><b>¥2.5</b></span></div></div>
+                </div>
+              </div>
+              <div class="ai-view-actions"><span class="ai-action-note">确认后创建订单；余额不足时生成支付二维码</span><button class="ai-secondary ai-back-review" type="button">修改需求</button><button class="ai-primary ai-open-create" type="button">确认下单</button></div>
+            </div>
+            <div class="ai-view" data-view="handoff">
+              <div class="ai-view-body">
+                <div class="ai-handoff-layout">
+                  <div class="ai-handoff-qr"><img src="assets/uu-mini-program-order-code.png" alt="UU跑腿微信小程序下单二维码"></div>
+                  <div class="ai-handoff-copy"><h3>订单已创建</h3><span class="ai-order-code">订单号 UU-DEMO-0721</span><p><span class="ai-balance-warning">账户余额不足</span>，已生成微信支付二维码，请扫码补充支付。</p><div class="ai-payment-amount"><span>待支付金额</span><strong>¥18.50</strong></div></div>
+                </div>
+              </div>
+              <div class="ai-view-actions"><span class="ai-action-note">当前演示账户余额不足；余额充足时将直接进入配送</span><button class="ai-secondary ai-cancel-created" type="button">取消订单</button><button class="ai-primary ai-simulate-pay" type="button">模拟扫码支付</button></div>
+            </div>
+            <div class="ai-view" data-view="matching">
+              <div class="ai-view-body"><div class="ai-matching"><div><div class="ai-matching-ring"></div><strong>支付完成，正在匹配附近跑男</strong><span>正在查询订单状态与附近运力</span></div></div></div>
+            </div>
+            <div class="ai-view" data-view="tracking">
+              <div class="ai-view-body"><div class="ai-track-layout"><div class="ai-mini-map" aria-label="演示配送路线"><span class="ai-map-label pickup">取件 · 楷林国际</span><span class="ai-map-label dropoff">送达 · 民航路地铁站</span><svg class="ai-map-route-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M20 22 V44 Q20 56 30 56 H60 Q68 56 68 66 H76 V78" fill="none" stroke="#ff5a00" stroke-width="1.7" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ai-runner-dot"><img src="assets/runner-avatar-3d-v2.png" alt="跑男实时位置"></span></div><div class="ai-track-panel"><span class="ai-track-status">跑男已接单 · 实时位置更新中</span><h3>正在前往取件点</h3><p>距离取件点约 1.2 公里</p><div class="ai-runner-card"><span class="ai-runner-avatar"><img src="assets/runner-avatar-3d-v2.png" alt="跑男王师傅3D卡通头像"></span><span><strong>王师傅 · 跑男</strong><span>已完成 2,386 单</span></span><span class="ai-track-time">约 6 分钟</span></div></div></div></div>
+              <div class="ai-view-actions"><span class="ai-action-note">可查询状态、取消未完成订单或追踪跑男</span><button class="ai-secondary ai-cancel-order" type="button">取消订单</button><button class="ai-secondary ai-start-over" type="button">再来一单</button><button class="ai-primary ai-track-refresh" type="button">刷新位置</button></div>
+            </div>
+            <div class="ai-view" data-view="cancelled">
+              <div class="ai-view-body"><div class="ai-success"><div><div class="ai-success-mark ai-cancelled-mark">✓</div><h3>订单已取消</h3><p>未完成订单已取消，本次配送不会继续执行。</p></div></div></div>
+              <div class="ai-view-actions"><span class="ai-action-note">需要配送时可以重新发单</span><button class="ai-primary ai-start-over" type="button">再来一单</button></div>
+            </div>
+          </section>
+        `);
       }
       const input = form.querySelector('.ai-order-input');
       if (!input) return;
-      input.value = '';
+      const demoDemand = '帮我从楷林国际取一份文件，送到民航路地铁站';
+      input.value = demoDemand;
       input.placeholder = '说出要办的事，AI 帮你生成订单';
-      form.addEventListener('submit', (event) => {
-        event.preventDefault();
-        const scrollTop = window.scrollY;
-        const value = input.value.trim();
-        if (!value) return input.focus();
-        document.activeElement?.blur();
+
+      const workspace = order.querySelector('.ai-workspace');
+      const views = [...workspace.querySelectorAll('.ai-view')];
+      const stepDots = [...workspace.querySelectorAll('[data-step]')];
+      const field = (name) => workspace.querySelector(`[data-field="${name}"] input`);
+      const authField = (name) => workspace.querySelector(`[data-auth-field="${name}"] input`);
+      let matchingTimer = 0;
+      let pendingDemand = demoDemand;
+      let hasVerifiedUser = false;
+      let currentPriceToken = '';
+      let cancelPending = false;
+
+      field('receiverPreview').addEventListener('input', () => {
+        field('receiverPreview').closest('.ai-field').classList.remove('is-invalid');
+        const note = workspace.querySelector('[data-view="review"] .ai-action-note');
+        if (note) note.textContent = '城市已由地址识别；手机号在创建订单时提交';
+      });
+
+      const showView = (name, step) => {
+        views.forEach((view) => view.classList.toggle('is-active', view.dataset.view === name));
+        stepDots.forEach((dot) => {
+          const dotStep = Number(dot.dataset.step);
+          dot.classList.toggle('is-current', dotStep === step);
+          dot.classList.toggle('is-done', dotStep < step);
+        });
+      };
+
+      const closeWorkspace = (focusInput = false) => {
+        window.clearTimeout(matchingTimer);
+        order.classList.remove('is-open');
+        hero.classList.remove('ai-active');
+        if (focusInput) requestAnimationFrame(() => input.focus());
+      };
+
+      const parseDemand = (value) => {
+        const pickup = value.match(/从(.+?)(?:取|拿|买)/)?.[1]?.trim();
+        const dropoff = value.match(/(?:送到|送去|送往|交给)(.+?)(?:，|。|$)/)?.[1]?.trim();
+        const receiverPhone = value.match(/(?:电话|手机号)\s*[:：]?\s*(1\d{10})/)?.[1];
+        const knownItem = ['文件', '鲜花', '药品', '钥匙', '蛋糕', '咖啡'].find((item) => value.includes(item));
+        if (pickup) field('pickup').value = pickup;
+        if (dropoff) field('dropoff').value = dropoff;
+        if (knownItem) field('item').value = knownItem;
+        if (receiverPhone) {
+          field('receiverPreview').value = receiverPhone;
+        }
+      };
+
+      const openReview = (value) => {
+        parseDemand(value);
+        workspace.querySelector('.ai-user-text').textContent = `已识别：${value}`;
         order.classList.add('is-open');
         hero.classList.add('ai-active');
-        messages.innerHTML = `<div class="ai-message user">${value.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</div><div class="ai-quote"><div class="ai-quote-title">AI 已完成预填，请核对</div><div class="ai-route"><div>取：楷林国际取一份文件</div><div>送：民航路地铁站</div></div><div class="ai-quote-action"><div class="ai-quote-meta"><div><strong>¥18.5</strong><small>预估价格</small></div><div><strong>37 分钟</strong><small>预计送达</small></div></div><button class="ai-confirm" type="button">手机扫码继续</button></div></div>`;
-        messages.scrollTop = messages.scrollHeight;
-        requestAnimationFrame(() => {
-          const previousBehavior = document.documentElement.style.scrollBehavior;
-          document.documentElement.style.scrollBehavior = 'auto';
-          hero.scrollTop = 0;
-          hero.scrollLeft = 0;
-          window.scrollTo(0, scrollTop);
-          document.documentElement.style.scrollBehavior = previousBehavior;
-        });
+        showView('review', 2);
+      };
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const value = input.value.trim();
+        const previousError = form.querySelector('.ai-input-error');
+        if (previousError) previousError.remove();
+        if (!value) {
+          form.insertAdjacentHTML('beforeend', '<span class="ai-input-error">先说一句需要 UU 帮你做什么</span>');
+          return input.focus();
+        }
+        document.activeElement?.blur();
+        pendingDemand = value;
+        order.classList.add('is-open');
+        hero.classList.add('ai-active');
+        if (hasVerifiedUser) openReview(value);
+        else showView('auth', 1);
+      });
+
+      workspace.addEventListener('click', (event) => {
+        const button = event.target.closest('button');
+        if (!button) return;
+        if (button.classList.contains('ai-workspace-close')) return closeWorkspace();
+        if (button.classList.contains('ai-code-send')) {
+          const phone = authField('userPhone');
+          if (!/^1\d{10}$/.test(phone.value.trim())) {
+            phone.closest('.ai-field').classList.add('is-invalid');
+            return phone.focus();
+          }
+          phone.closest('.ai-field').classList.remove('is-invalid');
+          button.disabled = true;
+          button.textContent = '已发送';
+          window.setTimeout(() => { button.disabled = false; button.textContent = '重新发送'; }, 900);
+          return;
+        }
+        if (button.classList.contains('ai-verify-user')) {
+          const userPhone = authField('userPhone');
+          const smsCode = authField('smsCode');
+          const phoneValid = /^1\d{10}$/.test(userPhone.value.trim());
+          const codeValid = /^\d{4,6}$/.test(smsCode.value.trim());
+          userPhone.closest('.ai-field').classList.toggle('is-invalid', !phoneValid);
+          smsCode.closest('.ai-field').classList.toggle('is-invalid', !codeValid);
+          if (!phoneValid || !codeValid) return (phoneValid ? smsCode : userPhone).focus();
+          button.disabled = true;
+          button.textContent = '正在验证…';
+          window.setTimeout(() => {
+            hasVerifiedUser = true;
+            button.disabled = false;
+            button.textContent = '验证并继续';
+            openReview(pendingDemand);
+          }, 650);
+          return;
+        }
+        if (button.classList.contains('ai-edit-demand')) return closeWorkspace(true);
+        if (button.classList.contains('ai-back-review')) return showView('review', 2);
+        if (button.classList.contains('ai-start-over')) {
+          input.value = demoDemand;
+          cancelPending = false;
+          return closeWorkspace(true);
+        }
+        if (button.classList.contains('ai-get-quote')) {
+          button.disabled = true;
+          button.textContent = '正在询价…';
+          window.setTimeout(() => {
+            workspace.querySelector('[data-summary="pickup"]').textContent = field('pickup').value || '楷林国际';
+            workspace.querySelector('[data-summary="dropoff"]').textContent = field('dropoff').value || '民航路地铁站';
+            workspace.querySelector('[data-summary="item"]').textContent = field('item').value || '文件';
+            currentPriceToken = `demo-price-${Date.now()}`;
+            button.disabled = false;
+            button.textContent = '确认并询价';
+            showView('quote', 3);
+          }, 650);
+          return;
+        }
+        if (button.classList.contains('ai-open-create')) {
+          if (!currentPriceToken) return showView('review', 2);
+          const receiverPhone = field('receiverPreview');
+          const receiverField = receiverPhone.closest('.ai-field');
+          if (!/^1\d{10}$/.test(receiverPhone.value.trim())) {
+            showView('review', 2);
+            receiverField.classList.add('is-invalid');
+            receiverPhone.placeholder = '创建订单前请填写手机号';
+            const note = workspace.querySelector('[data-view="review"] .ai-action-note');
+            if (note) note.textContent = '创建订单前需填写正确的收件人手机号';
+            return receiverPhone.focus();
+          }
+          receiverField.classList.remove('is-invalid');
+          button.disabled = true;
+          button.textContent = '正在创建订单…';
+          window.setTimeout(() => {
+            button.disabled = false;
+            button.textContent = '确认下单';
+            showView('handoff', 4);
+          }, 650);
+          return;
+        }
+        if (button.classList.contains('ai-simulate-pay')) {
+          showView('matching', 5);
+          matchingTimer = window.setTimeout(() => showView('tracking', 5), 1100);
+          return;
+        }
+        if (button.classList.contains('ai-cancel-created')) {
+          showView('cancelled', 4);
+          return;
+        }
+        if (button.classList.contains('ai-cancel-order')) {
+          const note = workspace.querySelector('[data-view="tracking"] .ai-action-note');
+          if (!cancelPending) {
+            cancelPending = true;
+            button.textContent = '确认取消';
+            if (note) note.textContent = '确认取消当前未完成订单？';
+            return;
+          }
+          cancelPending = false;
+          button.textContent = '取消订单';
+          showView('cancelled', 5);
+          return;
+        }
+        if (button.classList.contains('ai-track-refresh')) {
+          cancelPending = false;
+          const cancelButton = workspace.querySelector('.ai-cancel-order');
+          const note = workspace.querySelector('[data-view="tracking"] .ai-action-note');
+          if (cancelButton) cancelButton.textContent = '取消订单';
+          if (note) note.textContent = '可查询状态、取消未完成订单或追踪跑男';
+          button.disabled = true;
+          button.textContent = '位置更新中…';
+          window.setTimeout(() => {
+            button.disabled = false;
+            button.textContent = '位置已更新';
+            window.setTimeout(() => { button.textContent = '刷新位置'; }, 900);
+          }, 600);
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && order.classList.contains('is-open')) closeWorkspace();
       });
     })();
   </script>
