@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UU跑腿官网首页 · V2版</title>
+  <style>
+    :root{--orange:#ff5a00;--black:#111412;--gray:#666a67;--line:#dfe1de;--white:#fff;--mist:#f2f3f1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--white);color:var(--black);font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}a{text-decoration:none;color:inherit}h1,h2,h3,p,blockquote{margin:0}img{display:block}.shell{width:min(1320px,calc(100% - 96px));margin:auto}section[id],article[id],a[id],footer[id]{scroll-margin-top:84px}
+    .top{height:72px;background:rgba(255,255,255,.97);display:flex;align-items:center;border-bottom:1px solid rgba(17,20,18,.1);position:sticky;top:0;z-index:20;transition:transform .55s cubic-bezier(.22,1,.36,1),box-shadow .45s}.top.nav-hidden{transform:translateY(-100%)}.top.scrolled{box-shadow:0 8px 22px rgba(17,20,18,.06)}.top .shell{display:flex;align-items:center}.brand-logo{width:112px;display:flex;align-items:center;flex:0 0 auto}.brand-logo img{width:100%;height:auto}.logo{color:var(--orange);font-size:27px;font-weight:900;letter-spacing:-.06em}.logo small{display:block;color:#616460;font-size:8px;letter-spacing:.19em;margin-top:2px}.nav{display:flex;gap:28px;margin-left:42px;font-size:14px;white-space:nowrap}.nav a{position:relative;padding:26px 0;transition:color .35s}.nav a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--orange);transition:right .5s cubic-bezier(.22,1,.36,1)}.nav a:hover:after,.nav a.active:after{right:0}.nav a:hover,.nav a.active{color:var(--orange)}.top-actions{margin-left:auto;display:flex;align-items:center;gap:12px;font-size:13px;white-space:nowrap}.nav-download{height:42px;padding:0 10px;display:inline-flex;align-items:center;gap:9px}.nav-download:after{content:"⌄";font-size:15px;transform:translateY(-2px)}.nav-edition{height:42px;padding:0 17px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--black);transition:color .3s,border-color .3s,background .3s}.nav-edition:hover{background:#f3f4f1}.nav-edition.merchant{color:var(--orange);border-color:var(--orange)}.nav-edition.merchant:hover{background:var(--orange);color:#fff}.action{height:44px;padding:0 22px;background:var(--orange);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700;transition:transform .35s cubic-bezier(.22,1,.36,1),background .35s}.action:hover{transform:translateY(-3px);background:#e95000}.action:active{transform:translateY(0) scale(.98)}.action.dark{background:var(--black)}
+    .hero{height:860px;position:relative;overflow:hidden;background:#161a17}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,10,8,.88) 0%,rgba(7,10,8,.67) 39%,rgba(7,10,8,.12) 72%,rgba(7,10,8,.02) 100%)}.hero .shell{height:100%;position:relative;z-index:2;display:flex;align-items:center}.hero-copy{color:#fff;width:680px;padding:10px 0 46px}.hero-kicker{font-size:14px;font-weight:650;letter-spacing:.1em;margin-bottom:34px;color:#f0f1ef}.hero h1{font-size:84px;line-height:1.12;letter-spacing:-.035em;text-wrap:balance}.hero-bottom{display:block;margin-top:34px}.hero p{font-size:20px;line-height:1.82;color:rgba(255,255,255,.8);max-width:520px}.hero-actions{display:flex;flex-direction:row;align-items:center;gap:16px;margin-top:54px}.hero-actions .action,.hero-actions .ghost{height:64px;width:218px;padding:0 24px;display:inline-flex;align-items:center;justify-content:center;gap:12px;font:700 17px/1 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;letter-spacing:.01em;cursor:pointer}.hero-actions .action{border:1px solid var(--orange);box-shadow:0 10px 28px rgba(255,90,0,.2)}.hero-actions .ghost{border:1px solid #fff;background:rgba(255,255,255,.96);color:var(--black);transition:background .3s,border-color .3s,transform .3s}.hero-actions .ghost:hover{background:#fff;border-color:#fff;color:var(--orange);transform:translateY(-3px)}.hero-action-arrow{font-size:19px;font-weight:650;line-height:1;transform:translateY(-1px)}.hero-caption{position:absolute;z-index:3;right:48px;bottom:34px;color:rgba(255,255,255,.76);font-size:11px;letter-spacing:.08em}.hero-caption:before{content:"";display:inline-block;width:34px;height:1px;background:var(--orange);vertical-align:middle;margin-right:12px}
+    .hero-actions-wrap{position:relative;width:452px}.hero-actions .hero-order-trigger{border:1px solid rgba(255,255,255,.78);background:rgba(255,255,255,.96);box-shadow:none;color:var(--black);transition:none}.hero-actions .hero-order-trigger:hover{transform:none}.hero-actions .hero-order-trigger:not(.is-active):hover{border-color:rgba(255,255,255,.78);background:rgba(255,255,255,.96);color:var(--black)}.hero-actions .hero-order-trigger.is-active,.hero-actions .hero-order-trigger.is-active:hover{border-color:var(--orange);background:var(--orange);box-shadow:0 10px 28px rgba(255,90,0,.24);color:#fff}.hero-order-panel{position:absolute;bottom:calc(100% + 14px);left:0;width:218px;height:252px;padding:20px 24px;background:#fff;box-shadow:0 22px 52px rgba(0,0,0,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .3s cubic-bezier(.22,1,.36,1),visibility .25s,left .3s cubic-bezier(.22,1,.36,1)}.hero-order-panel[data-mode="client"]{left:234px}.hero-order-panel.is-open{opacity:1;visibility:visible;transform:none}.hero-order-panel:before{content:"";position:absolute;left:101px;bottom:-8px;width:16px;height:16px;background:#fff;transform:rotate(45deg)}.hero-order-qr{position:relative;width:170px;height:170px;flex:0 0 auto}.hero-order-qr>img:first-child{position:static;width:100%;height:100%;object-fit:contain}.hero .hero-order-caption{margin:0;color:#4d514e;font-size:14px;font-weight:600;line-height:1.4;white-space:nowrap}.hero-order-caption span{display:none}.hero-order-panel[data-mode="mini"] .hero-order-caption [data-caption="mini"],.hero-order-panel[data-mode="client"] .hero-order-caption [data-caption="client"]{display:inline}.hero-order-qr-logo{position:absolute!important;left:50%!important;top:50%!important;inset:auto!important;width:34px!important;height:34px!important;object-fit:cover!important;transform:translate(-50%,-50%)!important;border:4px solid #fff;box-sizing:content-box}
+    .brand-statement{padding:142px 0 128px}.statement-grid{display:grid;grid-template-columns:1.45fr .55fr;gap:120px;align-items:end}.statement-title{font-size:60px;line-height:1.24;letter-spacing:-.035em;max-width:920px;text-wrap:balance}.statement-title em{font-style:normal;color:var(--orange)}.statement-copy{font-size:16px;line-height:1.9;color:var(--gray);padding-bottom:8px}.statement-note{margin-top:28px;padding-top:18px;border-top:1px solid var(--black);font-size:12px;color:var(--black);display:flex;justify-content:space-between}
+    .service-guarantee{padding:108px 0 92px;background:#fff}.service-guarantee-copy{text-align:center;margin-bottom:4px}.service-guarantee-copy h2{font-size:46px;line-height:1.2;letter-spacing:-.035em}.service-guarantee-copy p{margin-top:16px;color:var(--gray);font-size:16px}.service-guarantee-scroll{overflow:hidden}.service-guarantee img{width:100%;height:auto}
+    .cap-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.cap-grid{display:grid;grid-template-columns:repeat(4,1fr)}.cap{padding:36px 34px 42px;border-right:1px solid var(--line)}.cap:first-child{border-left:1px solid var(--line)}.cap span{display:block;color:var(--orange);font-size:25px;font-weight:650;letter-spacing:-.04em}.cap h3{font-size:21px;margin:14px 0 10px}.cap p{font-size:13px;line-height:1.7;color:var(--gray)}
+    .section{padding:132px 0}.heading-row{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:62px}.heading-row h2{font-size:52px;line-height:1.18;letter-spacing:-.035em}.heading-row p{font-size:16px;line-height:1.9;color:var(--gray);max-width:570px;justify-self:end}.business{background:var(--mist)}.business-grid{display:grid;grid-template-columns:1.18fr .82fr;grid-template-rows:430px 430px;gap:18px}.business-card{position:relative;overflow:hidden;background:#222;color:#fff}.business-card:first-child{grid-row:span 2}.business-card img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}.business-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(6,8,7,.8) 100%)}.business-content{position:absolute;z-index:2;left:34px;right:34px;bottom:32px;display:flex;align-items:end;justify-content:space-between}.business-content h3{font-size:32px;letter-spacing:-.03em}.business-content p{font-size:13px;color:rgba(255,255,255,.72);margin-top:8px}.business-content b{width:44px;height:44px;border:1px solid rgba(255,255,255,.6);display:grid;place-items:center;font-size:16px}.business-card:hover img{transform:scale(1.025)}
+    .service-film{position:relative;overflow:hidden;background:#0b0e0c;color:#fff}.service-film-frame{position:relative;height:clamp(560px,56.25vw,800px);overflow:hidden}.service-film video{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;background:#0b0e0c}.service-film-frame:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,8,6,.08) 50%,rgba(5,8,6,.6) 100%);transition:opacity .45s ease}.film-meta{position:absolute;z-index:2;left:max(48px,calc((100vw - 1320px)/2));right:max(48px,calc((100vw - 1320px)/2));bottom:36px;display:flex;justify-content:space-between;align-items:end;gap:32px;transition:opacity .4s ease}.service-film.is-ending .film-meta,.service-film.is-ending .service-film-frame:after{opacity:0;pointer-events:none}.film-copy{display:flex;align-items:center;gap:14px}.film-copy:before{content:"";width:8px;height:8px;background:var(--orange);flex:0 0 auto}.film-copy strong{display:block;font-size:17px;letter-spacing:.01em}.film-copy span{display:block;margin-top:7px;color:rgba(255,255,255,.7);font-size:11px;letter-spacing:.08em}.film-toggle{width:48px;height:48px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(8,11,9,.22);backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center;font:600 13px/1 sans-serif;cursor:pointer;transition:background .3s,border-color .3s,transform .3s}.film-toggle:hover{background:var(--orange);border-color:var(--orange);transform:scale(1.06)}
+    .ability{background:var(--orange);color:#fff;padding:120px 0}.ability-intro{display:grid;grid-template-columns:1.25fr .75fr;gap:120px;align-items:end;margin-bottom:80px}.ability h2{font-size:58px;line-height:1.15;letter-spacing:-.035em;max-width:760px}.ability-intro p{font-size:17px;line-height:1.9;color:rgba(255,255,255,.82)}.ability-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.45)}.ability-item{padding:38px 34px 24px 0}.ability-item strong{font-size:47px;font-weight:600;letter-spacing:-.04em;display:block;margin-bottom:20px}.ability-item h3{font-size:23px;margin-bottom:11px}.ability-item p{font-size:15px;line-height:1.75;color:rgba(255,255,255,.82);max-width:245px}
+    .people{padding:0;background:#fff}.people-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:790px}.people-photo{position:relative;overflow:hidden;background:#eceeeb}.people-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}.people-copy{padding:100px max(48px,calc((100vw - 1320px)/2)) 92px 82px;display:flex;flex-direction:column;justify-content:center}.people-copy .label{font-size:13px;color:var(--orange);font-weight:750;margin-bottom:30px}.people-copy h2{font-size:55px;line-height:1.18;letter-spacing:-.035em}.people-copy blockquote{font-size:30px;line-height:1.55;margin:54px 0 38px;font-weight:610}.people-copy blockquote:before{content:"“";color:var(--orange);font-size:54px;line-height:0;vertical-align:-14px;margin-right:10px}.people-copy p{font-size:15px;line-height:1.9;color:var(--gray);max-width:500px}.people-sign{margin-top:38px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;display:flex;justify-content:space-between;color:#555}
+    .city{background:#101411;color:#fff}.city .heading-row p{color:#9fa39f}.city-gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:330px 330px;gap:12px}.city-img{position:relative;overflow:hidden}.city-img:first-child{grid-row:span 2}.city-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1),filter .6s}.city-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6))}.city-img span{position:absolute;z-index:2;left:20px;bottom:17px;font-size:12px;color:#fff;transition:color .35s}.city-img span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--orange);margin-right:9px}.city-img:hover img{transform:scale(1.018);filter:brightness(1.04)}.city-img:hover span{color:#fff}
+    .cooperate{padding:132px 0;background:#f3f4f1}.coop-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:96px;align-items:start}.coop-lead{padding:24px 0}.coop-lead h2{font-size:52px;line-height:1.18;letter-spacing:-.035em;margin-bottom:24px}.coop-lead p{color:var(--gray);line-height:1.9;max-width:500px}.coop-list{display:grid;gap:12px}.coop-item{padding:27px 30px;background:#fff;display:flex;align-items:center;justify-content:space-between;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}.coop-item:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(17,20,18,.07)}.coop-item h3{font-size:22px}.coop-item p{font-size:13px;color:var(--gray);margin-top:7px}.coop-item b{font-size:20px;color:var(--orange)}
+    .closing{background:var(--orange);overflow:hidden}.closing-desktop{display:block;width:min(1440px,calc(100% - 96px));height:auto;aspect-ratio:1774/887;object-fit:contain;margin:auto}.closing-mobile{display:none}.order-modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:24px;background:rgba(7,9,8,.64);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}.order-modal.is-open{opacity:1;visibility:visible}.order-dialog{position:relative;width:min(390px,100%);padding:38px 36px 34px;background:#fff;text-align:center;box-shadow:0 28px 90px rgba(0,0,0,.3);transform:translateY(16px) scale(.98);transition:transform .35s cubic-bezier(.22,1,.36,1)}.order-modal.is-open .order-dialog{transform:none}.order-close{position:absolute;right:14px;top:14px;width:36px;height:36px;border:0;background:#f1f2ef;color:#242724;font-size:23px;line-height:1;cursor:pointer}.order-qr{position:relative;width:188px;height:188px;margin:0 auto 22px}.order-qr-code{width:100%;height:100%;object-fit:contain}.order-qr-logo{position:absolute;left:50%;top:50%;width:38px;height:38px;object-fit:cover;transform:translate(-50%,-50%);border:5px solid #fff;box-sizing:content-box}.order-dialog h2{font-size:28px;letter-spacing:-.03em}.order-dialog p{margin-top:10px;color:var(--gray);font-size:14px;line-height:1.7}.order-badge{display:inline-block;margin-bottom:20px;padding:6px 10px;background:#fff0e7;color:var(--orange);font-size:12px;font-weight:700}.order-tip{display:flex;justify-content:center;gap:8px;margin-top:20px}.order-tip span{padding:6px 9px;background:#f3f4f1;color:#585d59;font-size:11px}
+    footer{background:#101312;color:#a8aca8;padding:70px 0 28px}.footer-grid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:55px}.footer-grid h4{color:#fff;font-size:14px;margin:0 0 20px}.footer-grid a{display:block;font-size:12px;margin:11px 0}.footer-desc{font-size:12px;line-height:1.8;margin-top:22px;max-width:260px}.foot-bottom{border-top:1px solid #303431;margin-top:54px;padding-top:24px;font-size:10px;display:flex;justify-content:space-between;color:#696e69}
+    .scroll-progress{position:fixed;left:0;top:0;width:100%;height:3px;background:var(--orange);z-index:30;transform:scaleX(0);transform-origin:left;will-change:transform}.hero img{will-change:transform}.js-reveal,.js-clip{opacity:1;transform:none;filter:none;clip-path:none}.motion-ready .hero-kicker,.motion-ready .hero h1,.motion-ready .hero-bottom{opacity:0;transform:translate3d(0,35px,0)}.motion-ready.hero-loaded .hero-kicker,.motion-ready.hero-loaded .hero h1,.motion-ready.hero-loaded .hero-bottom{opacity:1;transform:none;transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}.motion-ready.hero-loaded .hero h1{transition-delay:.12s}.motion-ready.hero-loaded .hero-bottom{transition-delay:.26s}.business-card,.city-img{transform-style:preserve-3d}.business-card img,.city-img img{will-change:transform}.business-content b,.coop-item b{transition:transform .45s cubic-bezier(.22,1,.36,1),background .35s,color .35s}.business-card:hover .business-content b{transform:translate(4px,-4px);background:#fff;color:var(--black)}.coop-item:hover b{transform:translate(5px,-4px)}
+    @media(max-width:900px){.shell{width:calc(100% - 36px)}.nav,.nav-download,.nav-edition.enterprise{display:none}.brand-logo{width:102px}.hero{height:760px}.hero-copy{width:100%;padding:0 0 10px}.hero h1{font-size:52px}.hero-bottom{margin-top:28px}.hero p{font-size:17px}.hero-actions{margin-top:38px}.hero:after{background:linear-gradient(90deg,rgba(7,10,8,.82),rgba(7,10,8,.25))}.statement-grid,.heading-row,.ability-intro,.people-grid,.coop-grid{grid-template-columns:1fr}.statement-title{font-size:42px}.service-guarantee{padding:76px 0 60px}.service-guarantee-copy h2{font-size:34px}.service-guarantee-copy p{font-size:14px}.service-guarantee-scroll{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.service-guarantee-scroll::-webkit-scrollbar{display:none}.service-guarantee img{width:820px;max-width:none}.cap-grid{grid-template-columns:1fr 1fr}.business-grid{grid-template-columns:1fr;grid-template-rows:500px 360px 360px}.business-card:first-child{grid-row:auto}.service-film-frame{height:62vw;min-height:310px}.service-film video{object-position:center}.film-meta{left:18px;right:18px;bottom:18px}.film-copy strong{font-size:14px}.film-copy span{display:none}.film-toggle{width:42px;height:42px}.ability-grid{grid-template-columns:1fr 1fr}.people-photo{height:680px}.people-copy{padding:76px 28px}.city-gallery{grid-template-columns:1fr 1fr;grid-template-rows:360px 260px 260px}.city-img:first-child{grid-row:auto;grid-column:span 2}.coop-lead{padding:0}.closing-desktop{width:calc(100% - 36px)}.footer-grid{grid-template-columns:1fr 1fr}.order-dialog{padding:34px 24px 28px}.order-qr{width:168px;height:168px}.order-qr-logo{width:34px;height:34px}}
+    @media(max-width:560px){.hero-actions-wrap{width:100%}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .action,.hero-actions .ghost{width:100%;min-width:0}.hero-order-panel,.hero-order-panel[data-mode="client"]{position:relative;top:auto;bottom:auto;left:0;width:100%;height:238px;margin-top:12px;padding:18px 20px}.hero-order-panel:before{display:none}.hero-order-qr{width:168px;height:168px}.hero-order-qr-logo{width:32px!important;height:32px!important}.closing-desktop{display:none}.closing-mobile{display:grid}.closing-mobile-panel{aspect-ratio:1/1;overflow:hidden}.closing-mobile-panel img{width:200%;max-width:none;height:auto;aspect-ratio:1774/887;object-fit:contain}.closing-mobile-panel:last-child img{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.top,.action,.js-reveal,.js-clip,.hero img,.business-card img,.city-img img{transition:none!important;transform:none!important;filter:none!important;clip-path:none!important;opacity:1!important}}
+    /* Confirmed AI ordering hero */
+    h1,h2,h3{font-weight:900}.statement-title,.heading-row h2,.service-guarantee-copy h2,.ability h2,.people-copy h2,.coop-lead h2,.business-content h3,.cap h3,.ability-item h3,.coop-item h3{font-weight:900}
+    .hero.hero-reference-theme,.hero.hero-reference-theme.ai-active{height:748px;background:#efefef;transition:none}.hero-reference-theme>img:first-child{left:50%;right:auto;width:auto;height:748px;top:0;bottom:auto;object-fit:contain;object-position:center bottom;filter:none;transform:translateX(calc(-50% + 44px))!important;will-change:auto}.hero-reference-theme:after{display:none}.hero-reference-theme .shell{width:min(1620px,calc(100% - 300px));align-items:center}.hero-reference-theme .hero-copy{width:720px;padding:0 0 24px;color:var(--black);transition:transform .4s cubic-bezier(.22,1,.36,1)}.hero-reference-theme .hero-kicker{display:flex;align-items:center;gap:18px;margin-bottom:30px;color:#4b4e4c;font-size:20px;font-weight:500;letter-spacing:.02em}.hero-reference-theme .hero-kicker strong{color:var(--orange);font-size:23px}.hero-reference-theme h1{font-size:68px;line-height:1.12;letter-spacing:-.05em;font-weight:900;color:#000;-webkit-text-stroke:.65px #000;paint-order:stroke fill}.hero-reference-theme .hero-bottom{margin-top:24px}.hero-reference-theme p{font-size:20px;line-height:1.75;color:#5f6360;max-width:560px}.hero-reference-theme.ai-active .hero-copy{transform:translateY(-62px)}
+    .ai-order{width:665px;margin-top:36px;border:1px solid #c9cdca;border-radius:8px;background:#fff;box-shadow:0 3px 12px rgba(17,20,18,.04);overflow:hidden}.ai-order-head{display:none;align-items:center;gap:9px;padding:11px 16px;border-bottom:1px solid #e4e6e4;color:#303431;font-size:13px}.ai-order.is-open .ai-order-head{display:flex}.ai-order-status{width:8px;height:8px;border-radius:50%;background:#38b764;box-shadow:0 0 0 4px rgba(56,183,100,.13)}.ai-order-head span:last-child{margin-left:auto;color:#777b78;font-size:11px}.ai-order-messages{display:none;max-height:190px;overflow:auto;padding:16px;gap:10px;flex-direction:column;background:#fff}.ai-order.is-open .ai-order-messages{display:flex}.ai-message.user{align-self:flex-end;max-width:88%;padding:10px 13px;background:var(--orange);color:#fff;font-size:13px}.ai-quote{align-self:flex-start;width:min(500px,96%);padding:15px 17px;background:#f4f5f3;border:1px solid #e0e3e0;color:var(--black)}.ai-quote-title{font-size:13px;font-weight:800;margin-bottom:10px}.ai-route{display:grid;gap:7px;color:#626763;font-size:12px}.ai-quote-action{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-top:13px;padding-top:12px;border-top:1px solid #dfe2df}.ai-quote-meta{display:flex;gap:28px}.ai-quote-meta strong{display:block;color:#ff6a1b;font-size:19px}.ai-quote-meta small{color:#777;font-size:10px}.ai-confirm{border:0;background:var(--orange);color:#fff;padding:10px 17px;font-weight:700}.ai-order-form{display:flex;align-items:center;gap:8px;padding:7px;background:#fff}.ai-order-input{height:56px;min-width:0;flex:1;border:0;outline:0;background:transparent;color:var(--black);padding:0 18px;font:500 19px inherit}.ai-order-submit{height:56px;min-width:140px;border:0;border-radius:6px;background:var(--orange);color:#fff;padding:0 24px;font:700 18px inherit;cursor:pointer}.ai-order-foot{margin-top:26px;color:#666b67;font-size:16px}.ai-order-foot span:before{content:"✓";width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;background:#42c982;color:#fff;margin-right:10px;font-size:13px;font-weight:800;vertical-align:-1px}
+    @media(max-width:900px){.hero.hero-reference-theme,.hero.hero-reference-theme.ai-active{height:760px}.hero-reference-theme>img:first-child{height:760px;top:0;object-position:63% bottom}.hero-reference-theme:after{inset:0;background:rgba(239,239,239,.94)}.hero-reference-theme .shell{width:calc(100% - 36px)}.hero-reference-theme .hero-copy{width:100%;padding:26px 0}.hero-reference-theme .hero-kicker{font-size:16px;margin-bottom:22px}.hero-reference-theme .hero-kicker strong{font-size:19px}.hero-reference-theme h1{font-size:46px}.hero-reference-theme p{font-size:16px}.hero-reference-theme .ai-order{width:100%;margin-top:28px}.hero-reference-theme .ai-order-input{font-size:15px}.hero-reference-theme .ai-order-submit{min-width:108px;font-size:15px}.hero-reference-theme .ai-order-foot{font-size:13px}.hero-reference-theme.ai-active .hero-copy{transform:translateY(-34px)}.hero-reference-theme.ai-active .ai-order-messages{max-height:176px}}
+    .hero-reference-theme:after{pointer-events:none}.hero-reference-theme .shell,.hero-reference-theme .hero-copy,.hero-reference-theme .ai-order,.hero-reference-theme .ai-order-form{pointer-events:auto}.hero-reference-theme .ai-order{position:relative;z-index:4}.hero-reference-theme .ai-order-form{position:relative;z-index:5}.hero-reference-theme .ai-order-input{position:relative;z-index:6;font-size:17px;font-weight:600;color:#272b28;cursor:text;pointer-events:auto}.hero-reference-theme .ai-order-input::placeholder{color:#555b56;opacity:1;font-weight:550}
+    .ai-order-capabilities{min-height:44px;padding:9px 14px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #ece4df;background:#fffaf7;color:#363a37;font-size:12px;white-space:nowrap}.ai-order-capabilities strong{margin-right:auto;font-size:13px;font-weight:800;color:#242824}.ai-order-capabilities span{padding:5px 9px;border:1px solid #ffd5bd;border-radius:999px;background:#fff;color:#f05a0b;font-weight:700}.ai-order.is-open .ai-order-capabilities{display:none}.hero-reference-theme .ai-order-submit{height:48px;min-width:124px;margin-right:4px;padding:0 20px;border-radius:4px;background:#ff5a00;color:#fff;font-size:17px;font-weight:850;letter-spacing:.02em;box-shadow:none;text-shadow:none}.hero-reference-theme .ai-order-submit:hover{background:#ed5300;box-shadow:none}.hero-reference-theme .ai-order-submit:focus-visible{outline:3px solid rgba(255,90,0,.24);outline-offset:3px}
+    .hero-reference-theme>img:first-child{z-index:0}.hero-reference-theme .hero-runner-v2{inset:auto 5.3% -316px auto;width:auto;height:1165px;z-index:1;object-fit:contain;object-position:center bottom;filter:none;transform:none!important;will-change:auto;pointer-events:none}.hero-reference-theme.ai-active .hero-runner-v2{height:1165px;inset:auto 5.3% -316px auto;transform:none!important}
+    @media(max-width:1400px){.hero-reference-theme .shell{width:calc(100% - 120px)}.hero-reference-theme .hero-copy{width:600px}.hero-reference-theme h1{font-size:58px}.hero-reference-theme .hero-runner-v2,.hero-reference-theme.ai-active .hero-runner-v2{right:1%;height:880px;bottom:-36px}}
+    @media(max-width:560px){.hero-reference-theme h1{font-size:34px;line-height:1.22;letter-spacing:-.035em}.hero-reference-theme .ai-order-input{font-size:14px}.hero-reference-theme .ai-order-submit{min-width:104px;padding:0 14px;font-size:16px}.ai-order-capabilities{justify-content:center;gap:5px;padding:8px}.ai-order-capabilities strong{display:none}.ai-order-capabilities span{padding:4px 7px;font-size:11px}}
+  </style>
+</head>
+<body>
+  <header class="top" id="top"><div class="shell"><a class="brand-logo" href="#top" aria-label="UU跑腿首页"><img src="assets/uu-logo.png" alt="UU跑腿"></a><nav class="nav"><a class="active" href="#top">首页</a><a>服务介绍</a><a>AI下单</a><a>开放平台</a><a>UU家政</a><a>UU货运</a><a>加入我们</a><a>关于UU</a></nav><div class="top-actions"><a class="nav-download">下载APP</a><a class="nav-edition enterprise">企业版</a><a class="nav-edition merchant">商家版</a></div></div></header>
+
+  <main>
+    <section class="hero hero-reference-theme"><img src="assets/ai-order-hero-clean-runner-v2.png" alt="高清UU跑男与橙色UU品牌图形"><div class="shell"><div class="hero-copy"><div class="hero-kicker"><strong>UU跑腿</strong><span>·</span><span>AI在线下单</span></div><h1>同城急事 一句话下单<br>专人直送 安心速达</h1><div class="hero-bottom"><p>说出取送需求，AI 自动识别地址、物品与时效，<br>快速生成订单，跑男专人直送。</p><div class="ai-order" id="ai-order"><div class="ai-order-head"><span class="ai-order-status"></span><strong>UU AI 智能下单</strong><span>需求已安全连接</span></div><div class="ai-order-messages" aria-live="polite"></div><form class="ai-order-form"><input class="ai-order-input" aria-label="描述跑腿需求" value="帮我从楷林国际取一份文件，送到民航路地铁站" autocomplete="off"><button class="ai-order-submit" type="submit">立即下单</button></form></div><div class="ai-order-foot"><span>AI 已识别取送地址、物品和时效，可直接下单</span></div></div></div></div></section>
+
+    <section class="brand-statement"><div class="shell"><div class="statement-grid"><h2 class="statement-title">我们赶的不只是时间，<br>是城市里每一件<em>不能耽搁的小事</em></h2><div><p class="statement-copy">UU跑腿连接城市中的即时需求与专业服务者。有人需要，有人响应；从接单到交付，每一步都清楚、可靠。</p><div class="statement-note"><span>UU BRAND PROMISE</span><span>可靠行动</span></div></div></div></div></section>
+
+    <section class="cap-strip"><div class="shell cap-grid"><div class="cap"><span>01</span><h3>城市服务网络</h3><p>持续连接用户、跑男与商家，承接多样的同城即时需求。</p></div><div class="cap"><span>02</span><h3>真实服务团队</h3><p>清晰身份、统一形象、明确任务，专业完成每一次服务。</p></div><div class="cap"><span>03</span><h3>全过程可见</h3><p>服务人员、任务状态和交付节点均可及时查看。</p></div><div class="cap"><span>04</span><h3>多业务协同</h3><p>个人跑腿、商家配送与开放能力形成完整服务体系。</p></div></div></section>
+
+    <section class="section business" id="business"><div class="shell"><div class="heading-row"><h2>服务城市生活，<br>也服务每一门生意</h2><p>无论是临时取送、帮买代办，还是门店配送，打开UU跑腿，城市里的急事都能更快得到回应。</p></div><div class="business-grid"><article class="business-card" id="uu-home"><img src="assets/BUK02529.jpg" alt="个人跑腿服务"><div class="business-content"><div><h3>个人跑腿服务</h3><p>取送、帮买、代办，回应生活中的临时需求</p></div><b>↗</b></div></article><article class="business-card" id="uu-freight"><img src="assets/BUK03082.jpg" alt="商家即时配送"><div class="business-content"><div><h3>商家即时配送</h3><p>为门店订单提供稳定、灵活的配送支持</p></div><b>↗</b></div></article><article class="business-card"><img src="assets/BUK01884.jpg" alt="开放平台"><div class="business-content"><div><h3>开放能力与合作</h3><p>连接更多平台和业务场景</p></div><b>↗</b></div></article></div></div></section>
+
+    <section class="service-guarantee" id="guarantee" aria-label="UU跑腿服务保障"><div class="shell"><header class="service-guarantee-copy"><h2>从下单到送达，全程有保障</h2><p>响应、交付、隐私与售后，每一步都有人认真负责</p></header><div class="service-guarantee-scroll"><img src="assets/uu-service-guarantee-icons-v1.png" alt="快速响应、专人服务、隐私保护、全程保障" loading="lazy" decoding="async"></div></div></section>
+
+    <section class="service-film" id="service-film" aria-label="UU跑男真实配送过程"><div class="service-film-frame"><video id="service-film-video" src="../UU官网履约完整收尾版_v5_16秒.mp4" autoplay muted loop playsinline preload="metadata" aria-label="UU跑男骑行、取件与交付场景"></video><div class="film-meta"><div class="film-copy"><div><strong>真实响应，正在城市里发生</strong><span>UU DELIVERY IN MOTION · 真实跑男履约影像</span></div></div><button class="film-toggle" type="button" aria-label="暂停配送视频" aria-pressed="false">Ⅱ</button></div></div></section>
+
+    <section class="ability" id="ability"><div class="shell"><div class="ability-intro"><h2>让每一次响应，<br>都更确定。</h2><p>速度是基础，可靠来自完整的服务过程。UU把人员、任务、位置和交付连接起来，让用户对事情的进展心中有数。</p></div><div class="ability-grid"><div class="ability-item"><strong>01</strong><h3>快速响应</h3><p>及时承接需求，减少用户等待。</p></div><div class="ability-item"><strong>02</strong><h3>过程透明</h3><p>关键节点持续更新，任务状态清楚。</p></div><div class="ability-item"><strong>03</strong><h3>认真交付</h3><p>核对物品与需求，完成有凭证。</p></div><div class="ability-item"><strong>04</strong><h3>服务保障</h3><p>遇到问题，有明确渠道及时承接。</p></div></div></div></section>
+
+    <section class="people" id="people"><div class="people-grid"><div class="people-photo"><img src="assets/BUK01672.jpg" alt="Eagle中的UU跑男真实模特"></div><div class="people-copy"><div class="label">真实的人，完成真实的托付</div><h2>每一件急事，<br>都有人认真对待</h2><blockquote>您放心，我现在就过去。</blockquote><p>统一的形象不是为了摆拍，而是让用户知道谁在提供服务。真实的跑男、准确的工装、清楚的动作，共同构成UU最有辨识度的品牌资产。</p><div class="people-sign"><span>UU跑男品牌形象</span><span>专业 · 友好 · 有行动力</span></div></div></div></section>
+
+    <section class="section city"><div class="shell"><div class="heading-row"><h2>UU正在城市里行动</h2><p>药店、写字楼、社区、商场和门店，每一张画面都来自具体的任务，不用抽象的速度符号代替真实服务。</p></div><div class="city-gallery"><div class="city-img"><img src="assets/BUK03184.jpg"><span>药店核对与取药</span></div><div class="city-img"><img src="assets/BUK01884.jpg"><span>办公文件交付</span></div><div class="city-img"><img src="assets/BUK03082.jpg"><span>商超临时采购</span></div><div class="city-img"><img src="assets/BUK02913.jpg"><span>门店取件服务</span></div><div class="city-img"><img src="assets/BUK01996.jpg"><span>重要物品交付</span></div></div></div></section>
+
+    <section class="cooperate" id="cooperate"><div class="shell"><div class="coop-grid"><div class="coop-lead"><h2>让更多城市需求，<br>得到及时回应</h2><p>UU持续连接用户、商家、服务者与合作伙伴，建设更可靠的同城即时服务网络。</p></div><div class="coop-list"><a class="coop-item" id="merchant-coop"><div><h3>成为商家客户</h3><p>获得稳定、灵活的即时配送服务</p></div><b>↗</b></a><a class="coop-item" id="open-platform"><div><h3>接入开放平台</h3><p>将UU同城服务接入现有业务</p></div><b>↗</b></a><a class="coop-item" id="join-us"><div><h3>加入UU跑男</h3><p>用专业服务回应城市需求</p></div><b>↗</b></a></div></div></div></section>
+
+    <section class="closing" id="order" aria-label="下载UU跑腿App及合作入口"><img class="closing-desktop" src="assets/uu-download-channels-v1.png" alt="随时随地，马上找UU。下载UU跑腿App，或打开微信和支付宝小程序下单，也可进入骑手招募、商家合作和开放平台" loading="lazy" decoding="async" width="1774" height="887"><div class="closing-mobile" aria-hidden="true"><div class="closing-mobile-panel"><img src="assets/uu-download-channels-v1.png" alt="" loading="lazy" decoding="async" width="1774" height="887"></div><div class="closing-mobile-panel"><img src="assets/uu-download-channels-v1.png" alt="" loading="lazy" decoding="async" width="1774" height="887"></div></div></section>
+  </main>
+
+  <div class="order-modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-modal-title" aria-hidden="true"><div class="order-dialog"><button class="order-close" type="button" aria-label="关闭二维码">×</button><span class="order-badge">微信扫码下单</span><div class="order-qr"><img class="order-qr-code" src="assets/uu-mini-program-order-code.png" alt="UU跑腿微信小程序下单码"></div><h2 id="order-modal-title">扫码，马上找UU</h2><p>打开微信扫一扫，进入UU跑腿下单页面</p><div class="order-tip"><span>填写地址</span><span>确认需求</span><span>立即呼叫</span></div></div></div>
+
+  <footer id="about"><div class="shell"><div class="footer-grid"><div><div class="logo">UU跑腿<small style="color:#7f847f">同城急事 · 找UU跑腿</small></div><p class="footer-desc">连接城市即时需求与专业服务者，让每一件不能耽搁的小事得到及时回应。</p></div><div><h4>服务业务</h4><a>个人跑腿</a><a>商家配送</a><a>开放平台</a></div><div><h4>合作生态</h4><a>商家合作</a><a>开放接入</a><a>加入跑男</a></div><div><h4>关于UU</h4><a>品牌介绍</a><a>加入我们</a><a>联系我们</a></div><div><h4>帮助支持</h4><a>服务说明</a><a>常见问题</a><a>用户协议</a></div></div><div class="foot-bottom"><span>© UU跑腿官网首页改版视觉概念</span><span>隐私政策 · 平台规则 · 法律声明</span></div></div></footer>
+  <script>
+    (() => {
+      const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const body = document.body;
+      const header = document.querySelector('.top');
+      const hero = document.querySelector('.hero');
+      const heroImage = hero.querySelector('img');
+      const serviceFilm = document.querySelector('#service-film');
+      const serviceVideo = document.querySelector('#service-film-video');
+      const filmToggle = document.querySelector('.film-toggle');
+      const progress = document.createElement('div');
+      progress.className = 'scroll-progress';
+      document.body.appendChild(progress);
+
+      if (!reduceMotion) {
+        body.classList.add('motion-ready');
+        requestAnimationFrame(() => body.classList.add('hero-loaded'));
+
+        const revealItems = [];
+
+        const clipItems = document.querySelectorAll('.business-card, .people-photo, .city-img');
+        clipItems.forEach((item, index) => {
+          item.classList.add('js-clip');
+          item.style.setProperty('--delay', `${(index % 4) * 80}ms`);
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const target = entry.target;
+            const delay = Number.parseInt(target.style.getPropertyValue('--delay'), 10) || 0;
+            if (target.classList.contains('js-clip')) {
+              target.animate([
+                { clipPath: 'inset(0 0 100% 0)' },
+                { clipPath: 'inset(0 0 0 0)' }
+              ], { duration: 1050, delay, easing: 'cubic-bezier(.22,1,.36,1)' });
+            } else {
+              target.animate([
+                { opacity: .35, transform: 'translate3d(0,42px,0)', filter: 'blur(5px)' },
+                { opacity: 1, transform: 'translate3d(0,0,0)', filter: 'blur(0)' }
+              ], { duration: 850, delay, easing: 'cubic-bezier(.22,1,.36,1)' });
+            }
+            target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: .04, rootMargin: '120px 0px 120px 0px' });
+        [...revealItems, ...clipItems].forEach((item) => observer.observe(item));
+      }
+
+      if (serviceVideo && filmToggle) {
+        const syncVideoControl = () => {
+          const paused = serviceVideo.paused;
+          filmToggle.textContent = paused ? '▶' : 'Ⅱ';
+          filmToggle.setAttribute('aria-label', paused ? '播放配送视频' : '暂停配送视频');
+          filmToggle.setAttribute('aria-pressed', String(paused));
+        };
+        filmToggle.addEventListener('click', () => {
+          if (serviceVideo.paused) serviceVideo.play().catch(() => {});
+          else serviceVideo.pause();
+          syncVideoControl();
+        });
+        serviceVideo.addEventListener('play', syncVideoControl);
+        serviceVideo.addEventListener('pause', syncVideoControl);
+        serviceVideo.addEventListener('timeupdate', () => {
+          const endCardStarts = Number.isFinite(serviceVideo.duration) && serviceVideo.currentTime >= serviceVideo.duration - 3.6;
+          serviceFilm?.classList.toggle('is-ending', endCardStarts);
+        });
+        if (reduceMotion) serviceVideo.pause();
+        syncVideoControl();
+      }
+
+      const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+      const setActiveNav = (activeLink) => navLinks.forEach(link => link.classList.toggle('active', link === activeLink));
+      const observedSections = [...new Set(navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean))];
+      navLinks.forEach(link => link.addEventListener('click', () => setActiveNav(link)));
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const primaryLink = navLinks.find(link => link.getAttribute('href') === `#${entry.target.id}`);
+          if (primaryLink) setActiveNav(primaryLink);
+        });
+      }, { rootMargin: '-30% 0px -58% 0px', threshold: 0 });
+      observedSections.forEach(section => sectionObserver.observe(section));
+
+      const heroOrderWrap = document.querySelector('.hero-actions-wrap');
+      const heroOrderPanel = document.querySelector('.hero-order-panel');
+      const heroOrderTriggers = [...document.querySelectorAll('.hero-order-trigger')];
+      const heroOrderPanelClose = document.querySelector('.hero-order-panel-close');
+      const supportsOrderHover = matchMedia('(hover: hover) and (pointer: fine)');
+      const heroOrderContent = {
+        mini: {
+          image: 'assets/uu-mini-program-order-code.png',
+          alt: 'UU跑腿小程序下单二维码'
+        },
+        client: {
+          image: 'assets/uu-client-download-code.png',
+          alt: 'UU跑腿客户端下载二维码'
+        }
+      };
+      const closeHeroOrderPanel = () => {
+        heroOrderPanel?.classList.remove('is-open');
+        heroOrderPanel?.setAttribute('aria-hidden', 'true');
+      };
+      const showHeroOrderPanel = (mode) => {
+        if (!heroOrderPanel || !heroOrderContent[mode]) return;
+        const data = heroOrderContent[mode];
+        const qr = heroOrderPanel.querySelector('.hero-order-qr > img:first-child');
+        qr.src = data.image;
+        qr.alt = data.alt;
+        heroOrderPanel.dataset.mode = mode;
+        heroOrderPanel.classList.add('is-open');
+        heroOrderPanel.setAttribute('aria-hidden', 'false');
+      };
+      heroOrderTriggers.forEach(trigger => {
+        const showCurrentCode = () => showHeroOrderPanel(trigger.dataset.orderMode);
+        trigger.addEventListener('pointerenter', () => {
+          if (supportsOrderHover.matches) showCurrentCode();
+        });
+        trigger.addEventListener('focus', showCurrentCode);
+        trigger.addEventListener('click', () => {
+          if (supportsOrderHover.matches) return;
+          const mode = trigger.dataset.orderMode;
+          const sameOpenMode = heroOrderPanel?.classList.contains('is-open') && heroOrderPanel.dataset.mode === mode;
+          if (sameOpenMode) closeHeroOrderPanel();
+          else showCurrentCode();
+        });
+      });
+      heroOrderWrap?.addEventListener('pointerleave', () => {
+        if (supportsOrderHover.matches) closeHeroOrderPanel();
+      });
+      heroOrderWrap?.addEventListener('focusout', event => {
+        if (!heroOrderWrap.contains(event.relatedTarget)) closeHeroOrderPanel();
+      });
+      heroOrderPanelClose?.addEventListener('click', closeHeroOrderPanel);
+      addEventListener('click', event => {
+        if (!heroOrderWrap?.contains(event.target)) closeHeroOrderPanel();
+      });
+      addEventListener('keydown', event => {
+        if (event.key === 'Escape') closeHeroOrderPanel();
+      });
+
+      const orderModal = document.querySelector('#order-modal');
+      const orderClose = orderModal?.querySelector('.order-close');
+      const openOrderModal = () => {
+        if (!orderModal) return;
+        orderModal.classList.add('is-open');
+        orderModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        orderClose?.focus();
+      };
+      const closeOrderModal = () => {
+        if (!orderModal) return;
+        orderModal.classList.remove('is-open');
+        orderModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      };
+      document.querySelectorAll('.js-order-open').forEach(button => button.addEventListener('click', openOrderModal));
+      orderClose?.addEventListener('click', closeOrderModal);
+      orderModal?.addEventListener('click', event => { if (event.target === orderModal) closeOrderModal(); });
+      addEventListener('keydown', event => { if (event.key === 'Escape') closeOrderModal(); });
+
+      let lastY = scrollY;
+      let ticking = false;
+      const updateScroll = () => {
+        const y = scrollY;
+        const max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+        header.classList.toggle('scrolled', y > 24);
+        header.classList.toggle('nav-hidden', y > lastY && y > 260);
+        if (!reduceMotion && y < hero.offsetHeight + 84) {
+          heroImage.style.transform = `translate3d(0,${y * .11}px,0) scale(1.035)`;
+        }
+        lastY = y;
+        ticking = false;
+      };
+      addEventListener('scroll', () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(updateScroll);
+      }, { passive: true });
+      updateScroll();
+
+      document.querySelectorAll('.business-card').forEach((card) => {
+        const image = card.querySelector('img');
+        card.addEventListener('pointermove', (event) => {
+          if (reduceMotion) return;
+          const rect = card.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - .5;
+          const y = (event.clientY - rect.top) / rect.height - .5;
+          image.style.transform = `scale(1.045) translate3d(${x * -8}px,${y * -8}px,0)`;
+        });
+        card.addEventListener('pointerleave', () => image.style.transform = '');
+      });
+    })();
+  </script>
+  <script>
+    (() => {
+      const form = document.querySelector('.ai-order-form');
+      const order = document.querySelector('.ai-order');
+      const messages = document.querySelector('.ai-order-messages');
+      const hero = document.querySelector('.hero-reference-theme');
+      if (!form || !order || !messages || !hero) return;
+      const heroBackdrop = hero.querySelector(':scope > img:first-child');
+      if (heroBackdrop) {
+        heroBackdrop.src = 'assets/ai-order-hero-u-transparent-v2.png';
+        heroBackdrop.alt = 'UU跑腿浅灰色品牌背景';
+      }
+      if (!hero.querySelector('.hero-runner-v2')) {
+        const runner = document.createElement('img');
+        runner.className = 'hero-runner-v2';
+        runner.src = 'assets/runner-buk01391-cutout-v2.png';
+        runner.alt = 'UU跑男';
+        hero.insertBefore(runner, hero.querySelector('.shell'));
+      }
+      if (!order.querySelector('.ai-order-capabilities')) {
+        const capabilities = document.createElement('div');
+        capabilities.className = 'ai-order-capabilities';
+        capabilities.innerHTML = '<strong>UU跑腿在线下单助手</strong><span>AI识别</span><span>安全验证</span><span>实时询价</span>';
+        order.insertBefore(capabilities, form);
+      }
+      const input = form.querySelector('.ai-order-input');
+      if (!input) return;
+      input.value = '';
+      input.placeholder = '说出要办的事，AI 帮你生成订单';
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const scrollTop = window.scrollY;
+        const value = input.value.trim();
+        if (!value) return input.focus();
+        document.activeElement?.blur();
+        order.classList.add('is-open');
+        hero.classList.add('ai-active');
+        messages.innerHTML = `<div class="ai-message user">${value.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</div><div class="ai-quote"><div class="ai-quote-title">AI 已完成预填，请核对</div><div class="ai-route"><div>取：楷林国际取一份文件</div><div>送：民航路地铁站</div></div><div class="ai-quote-action"><div class="ai-quote-meta"><div><strong>¥18.5</strong><small>预估价格</small></div><div><strong>37 分钟</strong><small>预计送达</small></div></div><button class="ai-confirm" type="button">手机扫码继续</button></div></div>`;
+        messages.scrollTop = messages.scrollHeight;
+        requestAnimationFrame(() => {
+          const previousBehavior = document.documentElement.style.scrollBehavior;
+          document.documentElement.style.scrollBehavior = 'auto';
+          hero.scrollTop = 0;
+          hero.scrollLeft = 0;
+          window.scrollTo(0, scrollTop);
+          document.documentElement.style.scrollBehavior = previousBehavior;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
